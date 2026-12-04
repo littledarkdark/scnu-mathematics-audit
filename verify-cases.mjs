@@ -104,3 +104,27 @@ assert.deepEqual(threeOctagons(2), [982 * 8, 4448 * 8, 4182 * 8]);
 assert.ok(threeOctagons(1).every((value, i) => value < threeOctagons(2)[i]));
 console.log("Case 0029: three exact Kirchhoff sums are smaller for attachment distance 1 than distance 2.");
 
+
+assert.ok(25 * 13 > 4 * 72);
+console.log("Case 0031: the bent and straight classes have distinct indices, so unequal multiplicities change the mean.");
+
+function det3(matrix) {
+  const [[a,b,c], [d,e,f], [g,h,i]] = matrix;
+  return a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g);
+}
+
+function characteristicNumerator(n, numerator, denominator) {
+  const B = [[1n, 0n, 1n], [0n, 2n*n-7n, 1n], [2n, n-3n, n-1n]];
+  const scaled = B.map((row, i) => row.map((entry, j) => (i === j ? 2n*numerator : 0n) - denominator*entry));
+  const determinant = det3(scaled);
+  assert.equal(determinant % 2n, 0n);
+  return determinant / 2n;
+}
+const n = 20n, denominator = 10000n, numerator = 170600n;
+const corrected = characteristicNumerator(n, numerator, denominator);
+const printed = corrected + 6n * denominator**3n;
+assert.ok(corrected < 0n && printed > 0n);
+assert.ok(numerator > (n-3n) * denominator);
+assert.ok(2n*n*n-15n*n+24n > 0n);
+console.log("Case 0040: the exact rational 17.06 separates the printed threshold from the true spectral radius.");
+

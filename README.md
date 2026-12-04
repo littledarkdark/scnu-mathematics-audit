@@ -1,6 +1,6 @@
 # 华南师范大学数学论文独立核查
 
-本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批三十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
+本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批四十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
 
 - [论文稿](MANUSCRIPT.md)
 - [完整书目和分卷核查记录](INDEX.md)
@@ -53,6 +53,16 @@
 | 0028 | [The Sombor index and coindex of two-trees](paper-0028.md) | [10.3934/math.2023967](https://doi.org/10.3934/math.2023967) | B | 定理 2.5 的递推代入。 |
 | 0029 | [随机环辛烷链的三类Kirchhoff指数](paper-0029.md) | [10.6054/j.jscnun.2021031](https://doi.org/10.6054/j.jscnun.2021031) | S | 三类 Kirchhoff 指数的最小结构。 |
 | 0030 | [Maximal graphs with a prescribed complete bipartite graph as a star complement](paper-0030.md) | [10.3934/math.2021419](https://doi.org/10.3934/math.2021419) | B | 表 3 的两条不可实现的邻域交。 |
+| 0031 | [若干类芳香族化合物的改良 Sombor 指数](paper-0031.md) | [10.6054/j.jscnun.2021063](https://doi.org/10.6054/j.jscnun.2021063) | S | 定理 3、9 把等权接法当成等权分子图。 |
+| 0032 | [Ordering Chemical Graphs by Sombor Indices and Its Applications](paper-0032.md) | [10.46793/match.87-1.005l](https://doi.org/10.46793/match.87-1.005l) | A | 定理 3.6、3.7 的严格排序漏排同值图。 |
+| 0033 | [Bounds of modified Sombor index, spectral radius and energy](paper-0033.md) | [10.3934/math.2021653](https://doi.org/10.3934/math.2021653) | A | 多项谱界或图指标界的取等范围过窄。 |
+| 0034 | [On Extremal Sombor Indices of Chemical Graphs, and Beyond](paper-0034.md) | [10.46793/match.89-2.415l](https://doi.org/10.46793/match.89-2.415l) | A | 第三小值的取等分类漏图。 |
+| 0035 | [A general result on the spectral radii of nonnegative k-uniform tensors](paper-0035.md) | [10.3934/math.2020121](https://doi.org/10.3934/math.2020121) | A | 图谱半径汇总表的参数错一轮。 |
+| 0036 | [On the spectrum of an equitable quotient matrix and its application](paper-0036.md) | [10.1016/j.laa.2019.04.013](https://doi.org/10.1016/j.laa.2019.04.013) | A | 定理 4.6(iv) 的列式给出错误极值。 |
+| 0037 | [A sharp upper bound on the spectral radius of a nonnegative k-uniform tensor and its applications to (directed) hypergraphs](paper-0037.md) | [10.1186/s13660-020-2305-2](https://doi.org/10.1186/s13660-020-2305-2) | B | 定理 2.1 证明的除零及量词范围。 |
+| 0038 | [The expected values and variances for degree-based topological indices in three random chains](paper-0038.md) | [10.2298/fil2418563z](https://doi.org/10.2298/fil2418563z) | A | 命题 5.4 的随机链均值比较。 |
+| 0039 | [Spectral radius and spanning trees of graphs with leaf distance at least four](paper-0039.md) | [10.2298/fil2532607l](https://doi.org/10.2298/fil2532607l) | B | 两个谱定理证明中的多项式与前提误写。 |
+| 0040 | [The existence of a {P₂, C₃, P₅, T(3)}-factor based on the size or the Aα-spectral radius of graphs](paper-0040.md) | [10.2298/fil2520077z](https://doi.org/10.2298/fil2520077z) | A | 推论 1.3 的充分条件有反例。 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 
