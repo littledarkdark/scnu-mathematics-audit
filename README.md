@@ -1,6 +1,6 @@
 # 华南师范大学数学论文独立核查
 
-本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批二十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
+本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批三十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
 
 - [论文稿](MANUSCRIPT.md)
 - [完整书目和分卷核查记录](INDEX.md)
@@ -43,6 +43,16 @@
 | 0018 | [The structure of graphs with extremal hyper-Wiener index](paper-0018.md) | [10.2298/FIL2416863L](https://doi.org/10.2298/FIL2416863L) | B | 块内求和重复计数，另有路径识别推断缺少森林条件。 |
 | 0019 | [Extremal Results on ℓ-Connected Graphs or Pancyclic Graphs Based on Wiener-Type Indices](paper-0019.md) | [10.3390/math13010010](https://doi.org/10.3390/math13010010) | B | 引理 1 的等式不能反推直径，实际应用所需的正向成立。 |
 | 0020 | [On the Sum of a Topological Index and Its Reciprocal Index for Unicyclic Graphs](paper-0020.md) | [10.46793/match.93-3.839A](https://doi.org/10.46793/match.93-3.839A) | B | 更正差值公式和四边形边界，全文极值及取等已重证。 |
+| 0021 | [On Bond Incident Molecular Descriptors of Molecular Trees with Perfect Matching](paper-0021.md) | [10.46793/match.97-2.12026](https://doi.org/10.46793/match.97-2.12026) | S | 定理 3(b)(i) 的十四顶点反例。 |
+| 0022 | [Sombor Index of c-Cyclic Chemical Graphs](paper-0022.md) | [10.46793/match.90-2.495L](https://doi.org/10.46793/match.90-2.495L) | B | 引理 2.7 的连通性缺口。 |
+| 0023 | [Extremal Sombor Indices of Tetracyclic (Chemical) Graphs](paper-0023.md) | [10.46793/match.88-3.573L](https://doi.org/10.46793/match.88-3.573L) | B | 表 3 的边权常数。 |
+| 0024 | [Spectral Properties of p-Sombor Matrices and Beyond](paper-0024.md) | [10.46793/match.87-1.059L](https://doi.org/10.46793/match.87-1.059L) | S | 定理 5.3 的能量数值界。 |
+| 0025 | [The Spectral Properties of p-Sombor (Laplacian) Matrix of Graphs](paper-0025.md) | [10.3770/j.issn:2095-2651.2023.03.003](https://doi.org/10.3770/j.issn:2095-2651.2023.03.003) | A | 等号分类及删边小阶边界。 |
+| 0026 | [The expected values and variances for Sombor indices in a general random chain](paper-0026.md) | [10.1016/j.amc.2021.126521](https://doi.org/10.1016/j.amc.2021.126521) | S | 推论 4.6 的螺环链均值。 |
+| 0027 | [Regular Graphs with a Complete Bipartite Graph as a Star Complement](paper-0027.md) | [10.3770/j.issn:2095-2651.2023.05.001](https://doi.org/10.3770/j.issn:2095-2651.2023.05.001) | A | 引理 4.1 的正则性假设。 |
+| 0028 | [The Sombor index and coindex of two-trees](paper-0028.md) | [10.3934/math.2023967](https://doi.org/10.3934/math.2023967) | B | 定理 2.5 的递推代入。 |
+| 0029 | [随机环辛烷链的三类Kirchhoff指数](paper-0029.md) | [10.6054/j.jscnun.2021031](https://doi.org/10.6054/j.jscnun.2021031) | S | 三类 Kirchhoff 指数的最小结构。 |
+| 0030 | [Maximal graphs with a prescribed complete bipartite graph as a star complement](paper-0030.md) | [10.3934/math.2021419](https://doi.org/10.3934/math.2021419) | B | 表 3 的两条不可实现的邻域交。 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 

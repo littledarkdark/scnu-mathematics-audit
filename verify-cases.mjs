@@ -45,3 +45,62 @@ console.log("Case 0451: maximum degree 3 and Wiener polarity index 6.");
 assert.equal(12 / 2, 6);
 assert.equal(2 * (12 / 3) - 12 / 4, 5);
 console.log("Case 0453: the actual value 6/12 exceeds 5/12.");
+
+const weights = [
+  [2, 3, 5, 9],
+  [3, 4, 6, 10],
+  [5, 6, 8, 10],
+  [9, 10, 10, 15],
+];
+const core = [[0, 1], [1, 2], [0, 3], [0, 4], [1, 5], [2, 6]];
+const matching = Array.from({ length: 7 }, (_, i) => [i, i + 7]);
+const treeEdges = [...core, ...matching];
+const degree = Array(14).fill(0);
+for (const [u, v] of treeEdges) {
+  degree[u] += 1;
+  degree[v] += 1;
+}
+assert.equal(Math.max(...degree), 4);
+assert.equal(new Set(matching.flat()).size, 14);
+assert.equal(treeEdges.reduce((sum, [u, v]) => sum + weights[degree[u]-1][degree[v]-1], 0), 96);
+assert.equal(95 + weights[3][3] - weights[1][3] - weights[2][3] + weights[1][2], 96);
+console.log("Case 0021: the specified matching tree gives 96 instead of the printed upper bound 95.");
+
+function threeOctagons(position) {
+  const resistance8 = (u, v) => {
+    const delta = Math.abs(u - v);
+    return delta * (8 - delta);
+  };
+  const entry = [0, 0, 0];
+  const exit = [0, position, 0];
+  const degree = Array(24).fill(2);
+  degree[0] += 1;
+  degree[8] += 1;
+  degree[8 + position] += 1;
+  degree[16] += 1;
+  const sums8 = [0, 0, 0];
+  for (let u = 0; u < 24; u += 1) {
+    for (let v = u + 1; v < 24; v += 1) {
+      const left = Math.floor(u / 8), right = Math.floor(v / 8);
+      let r8;
+      if (left === right) {
+        r8 = resistance8(u % 8, v % 8);
+      } else {
+        r8 = 8 * (right - left) + resistance8(u % 8, exit[left]) + resistance8(entry[right], v % 8);
+        for (let middle = left + 1; middle < right; middle += 1) {
+          r8 += resistance8(entry[middle], exit[middle]);
+        }
+      }
+      sums8[0] += r8;
+      sums8[1] += r8 * degree[u] * degree[v];
+      sums8[2] += r8 * (degree[u] + degree[v]);
+    }
+  }
+  return sums8;
+}
+
+assert.deepEqual(threeOctagons(1), [942 * 8, 8491 * 4, 4002 * 8]);
+assert.deepEqual(threeOctagons(2), [982 * 8, 4448 * 8, 4182 * 8]);
+assert.ok(threeOctagons(1).every((value, i) => value < threeOctagons(2)[i]));
+console.log("Case 0029: three exact Kirchhoff sums are smaller for attachment distance 1 than distance 2.");
+
