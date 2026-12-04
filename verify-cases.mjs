@@ -128,3 +128,56 @@ assert.ok(numerator > (n-3n) * denominator);
 assert.ok(2n*n*n-15n*n+24n > 0n);
 console.log("Case 0040: the exact rational 17.06 separates the printed threshold from the true spectral radius.");
 
+
+// Case 0044: determinants of the two leading walk-matrix minors.
+function determinant(matrix) {
+  if (matrix.length === 0) return 1n;
+  return matrix[0].reduce((sum, value, column) => {
+    const minor = matrix.slice(1).map(row => row.filter((_, i) => i !== column));
+    return sum + (column % 2 === 0 ? value : -value) * determinant(minor);
+  }, 0n);
+}
+
+for (const [size, expected] of [[5, -2n], [6, -4n]]) {
+  const edges = Array.from({ length: size - 2 }, (_, i) => [i, i + 1]);
+  edges.push([1, size - 1]);
+  const walk = Array.from({ length: size }, () => []);
+  let current = Array(size).fill(1n);
+  for (let step = 0; step < size; step += 1) {
+    for (let i = 0; i < size; i += 1) walk[i].push(current[i]);
+    const next = Array(size).fill(0n);
+    for (const [u, v] of edges) {
+      next[u] += current[v];
+      next[v] += current[u];
+    }
+    current = next;
+  }
+  assert.deepEqual(walk[0], walk[size - 1]);
+  assert.equal(determinant(walk.slice(0, -1).map(row => row.slice(0, -1))), expected);
+}
+console.log("Case 0044: the exact minors certify almost controllability for both counterexamples.");
+
+// Case 0048: the entries represent subsets of {1,2,3} in binary.
+const supports = [[2, 5, 1], [5, 6, 1], [1, 1, 1]];
+function combine(left, right) {
+  let union = 0;
+  for (let j = 0; j < 3; j += 1) {
+    for (let k = 0; k < 3; k += 1) {
+      if ((left & (1 << j)) && (right & (1 << k))) union |= supports[j][k];
+    }
+  }
+  return union;
+}
+let columns = new Set([1, 2, 4]);
+const counts = [columns.size];
+for (let h = 1; h <= 6; h += 1) {
+  const next = new Set();
+  for (const left of columns) for (const right of columns) next.add(combine(left, right));
+  columns = next;
+  counts.push(columns.size);
+  if (h < 6) assert.notDeepEqual([...columns], [7]);
+}
+assert.deepEqual(counts, [3, 4, 5, 4, 3, 2, 1]);
+assert.deepEqual([...columns], [7]);
+console.log("Case 0048: the specified tensor is first positive at power 6.");
+

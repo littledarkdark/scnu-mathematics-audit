@@ -1,6 +1,6 @@
 # 华南师范大学数学论文独立核查
 
-本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批四十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
+本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批五十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
 
 - [论文稿](MANUSCRIPT.md)
 - [完整书目和分卷核查记录](INDEX.md)
@@ -63,6 +63,16 @@
 | 0038 | [The expected values and variances for degree-based topological indices in three random chains](paper-0038.md) | [10.2298/fil2418563z](https://doi.org/10.2298/fil2418563z) | A | 命题 5.4 的随机链均值比较。 |
 | 0039 | [Spectral radius and spanning trees of graphs with leaf distance at least four](paper-0039.md) | [10.2298/fil2532607l](https://doi.org/10.2298/fil2532607l) | B | 两个谱定理证明中的多项式与前提误写。 |
 | 0040 | [The existence of a {P₂, C₃, P₅, T(3)}-factor based on the size or the Aα-spectral radius of graphs](paper-0040.md) | [10.2298/fil2520077z](https://doi.org/10.2298/fil2520077z) | A | 推论 1.3 的充分条件有反例。 |
+| 0041 | [Proof of a conjecture on the ε-spectral radius of trees](paper-0041.md) | [10.3934/math.2023217](https://doi.org/10.3934/math.2023217) | B | ε-谱半径的判别式与单调范围。 |
+| 0042 | [The maximum spectral radius of graphs of given size with forbidden subgraph](paper-0042.md) | [10.1016/j.laa.2023.02.019](https://doi.org/10.1016/j.laa.2023.02.019) | A | 推论 1.4 漏掉无孤立点假设。 |
+| 0043 | [Signed graphs with exactly two distinct main eigenvalues](paper-0043.md) | [10.1016/j.laa.2024.04.025](https://doi.org/10.1016/j.laa.2024.04.025) | S | 定理 4.15 的阶数与同余条件有反例。 |
+| 0044 | [Further results on almost controllable graphs](paper-0044.md) | [10.1016/j.laa.2023.07.029](https://doi.org/10.1016/j.laa.2023.07.029) | A | 命题 2.4、2.6 的择一条件不足。 |
+| 0045 | [Almost controllable graphs and beyond](paper-0045.md) | [10.1016/j.disc.2023.113743](https://doi.org/10.1016/j.disc.2023.113743) | S | 定理 4.6 的余图分类缺项。 |
+| 0046 | [The maximum α-spectral radius and the majorization theorem of k-uniform supertrees](paper-0046.md) | [10.1016/j.dam.2020.06.026](https://doi.org/10.1016/j.dam.2020.06.026) | A | 变边合并重复边及边数边界。 |
+| 0047 | [Sharp Bounds for the Spectral Radii of Nonnegative Tensors](paper-0047.md) | [10.1007/s11464-020-0006-2](https://doi.org/10.1007/s11464-020-0006-2) | B | 谱半径估计的判别式及退化分支。 |
+| 0048 | [Some Properties of the Strong Primitivity of Nonnegative Tensors](paper-0048.md) | [10.1155/2018/5241490](https://doi.org/10.1155/2018/5241490) | S | 二维强本原张量的充要分类与强本原度问题。 |
+| 0049 | [Which cospectral graphs have same degree sequences](paper-0049.md) | [10.1016/j.disc.2018.07.017](https://doi.org/10.1016/j.disc.2018.07.017) | B | 余谱必须按重数计算。 |
+| 0050 | [The Minimal Total Irregularity of Some Classes of Graphs](paper-0050.md) | [10.2298/fil1605203z](https://doi.org/10.2298/fil1605203z) | B | 单点树的等号边界。 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 
