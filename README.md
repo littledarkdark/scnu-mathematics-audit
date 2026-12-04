@@ -1,2 +1,58 @@
-# scnu-mathematics-audit
-Independent verification of published mathematical results, with a manuscript and reproducible cases.
+# 华南师范大学数学论文独立核查
+
+本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。本页展示首批二十篇和两篇补充样例。其他论文可由完整索引定位。分级依据为各页列出的证据与影响范围。
+
+- [论文稿](MANUSCRIPT.md)
+- [完整书目和分卷核查记录](INDEX.md)
+- [全文核查完成的 12 篇记录](FULL-TEXT-REVIEWS.md)
+- [可复算示例](verify-cases.mjs)
+
+## 阶段统计
+
+| 核查结果 | 篇数 |
+| --- | ---: |
+| 已确认有错误或证明缺口 | 449 |
+| 刊行版明确标为猜想，且已有反例 | 1 |
+| 全文已核完，未发现影响数学结论的错误 | 12 |
+
+全校论文总数尚待核定。上表按论文统计。同一篇论文的多轮核查合并计数。
+
+## 论文索引
+
+可用浏览器页面搜索，按原文题名、DOI 或编号查找。
+
+| 编号 | 论文 | 刊行出处 | 最高等级 | 核查结论 |
+| --- | --- | --- | --- | --- |
+| 0001 | [求解绝对值方程组的广义SOR型方法](paper-0001.md) | [10.6054/j.jscnun.2024012](https://doi.org/10.6054/j.jscnun.2024012) | S | 满足定理 3 所列条件的标量迭代进入四步周期。 |
+| 0002 | [S-quantale同余的进一步刻画](paper-0002.md) | [10.6054/j.jscnun.2019017](https://doi.org/10.6054/j.jscnun.2019017) | B | 命题 1 的证明把不封闭的集合称为子 S-quantale。已有替代证明。 |
+| 0003 | [一个对称等式的若干研究](paper-0003.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3501.pdf) | A | 定理 5 的充要条件漏掉由一正一负两个立方构成的正整数。 |
+| 0004 | [对一类既约数组的既约限度探究](paper-0004.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3466.pdf#page=2) | A | 定理 6 将三素数乘积数组的极值写成素数原数组的极值。 |
+| 0005 | [From Ultimate Energy to Graph Energies](paper-0005.md) | [10.46793/match.91-3.769C](https://doi.org/10.46793/match.91-3.769C) | S | 六边形图反驳定理 3 的二分图能量下界，正确公式已证。 |
+| 0006 | [Some Results on Zinbiel Algebras and Rota–Baxter Operators](paper-0006.md) | [10.3390/axioms13050314](https://doi.org/10.3390/axioms13050314) | S | 定理 2 的核心分类收录了不满足 Rota–Baxter 恒等式的矩阵。 |
+| 0007 | [Hankel determinants, Fekete-Szegö inequality, and estimates of initial coefficients for certain subclasses of analytic functions](paper-0007.md) | [10.3934/math.2024314](https://doi.org/10.3934/math.2024314) | A | 四阶 Hankel 估计依赖的系数公式有反例，最终上界待重证。 |
+| 0008 | [Unified Extremal Results for (Exponential) Bond Incident Degree Indices of Trees](paper-0008.md) | [10.46793/match.92-1.151L](https://doi.org/10.46793/match.92-1.151L) | A | 三条推论将逐边指数和写错，定理 1.1 另有结构证明缺口。 |
+| 0009 | [Note on the Minimum Bond Incident Degree Indices of k-Cyclic Graphs](paper-0009.md) | [10.46793/match.91-1.255L](https://doi.org/10.46793/match.91-1.255L) | B | 引理 3.2 在 p=1 时不能严格递减，后续应用只需 p>1。 |
+| 0010 | [On sufficient conditions for Hamiltonicity of graphs, and beyond](paper-0010.md) | [10.1007/s10878-024-01110-4](https://doi.org/10.1007/s10878-024-01110-4) | A | 定理 2.4 指定的取等图实际低于门槛 50，严格充分条件另待复核。 |
+| 0011 | [Extremal Kirchhoff index in polycyclic chains](paper-0011.md) | [10.1016/j.dam.2024.01.046](https://doi.org/10.1016/j.dam.2024.01.046) | A | 六边形链反驳两条引理，奇数边数分支另待核查。 |
+| 0012 | [Two-grid finite element method with an H2N2 interpolation for two-dimensional nonlinear fractional multi-term mixed sub-diffusion and diffusion wave equation](paper-0012.md) | [10.3934/math.2024010](https://doi.org/10.3934/math.2024010) | A | 首时间步的离散式与截断误差结论冲突。 |
+| 0013 | [Diameter vs. Laplacian eigenvalue distribution](paper-0013.md) | [10.13001/ela.2024.8757](https://doi.org/10.13001/ela.2024.8757) | A | 引理 2.9 的等号分类漏掉星图。 |
+| 0014 | [Multiplicative Sombor index of trees](paper-0014.md) | [10.7546/nntdm.2024.30.2.453-460](https://doi.org/10.7546/nntdm.2024.30.2.453-460) | A | 非连通图反驳推论的下界，已证连通与任意图的修正锐界。 |
+| 0015 | [A note on the Diophantine equation (x^k−1)(y^k−1)^2=z^k−1](paper-0015.md) | [10.7546/nntdm.2024.30.4.825-831](https://doi.org/10.7546/nntdm.2024.30.4.825-831) | A | 证明中的无解断言及幂比较有反例，另有单列的猜想反例。 |
+| 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |
+| 0017 | [Maximum values of the edge Mostar index in tricyclic graphs](paper-0017.md) | [10.2298/FIL2428967H](https://doi.org/10.2298/FIL2428967H) | A | 八边与九边反例分别反驳两条核图引理。 |
+| 0018 | [The structure of graphs with extremal hyper-Wiener index](paper-0018.md) | [10.2298/FIL2416863L](https://doi.org/10.2298/FIL2416863L) | B | 块内求和重复计数，另有路径识别推断缺少森林条件。 |
+| 0019 | [Extremal Results on ℓ-Connected Graphs or Pancyclic Graphs Based on Wiener-Type Indices](paper-0019.md) | [10.3390/math13010010](https://doi.org/10.3390/math13010010) | B | 引理 1 的等式不能反推直径，实际应用所需的正向成立。 |
+| 0020 | [On the Sum of a Topological Index and Its Reciprocal Index for Unicyclic Graphs](paper-0020.md) | [10.46793/match.93-3.839A](https://doi.org/10.46793/match.93-3.839A) | B | 更正差值公式和四边形边界，全文极值及取等已重证。 |
+| 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
+| 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
+
+## 分级标准
+
+| 等级 | 数学影响 |
+| --- | --- |
+| S | 论文核心结论在刊行假设下有反例。 |
+| A | 重要的次级结论、适用范围或取等分类有反例，或核心证明存在尚未解决的实质缺口。 |
+| B | 已定位的局部数学错误或证明缺口。已有修正或补证支持相关主要结论。 |
+| C | 符号、编号或排印错误。修正后推导与结论均成立。 |
+
+逐处评级，按同一篇论文所含问题的最高等级展示。证据状态单独列出，例如「精确反例」「补证完成」或「仍待证明」。刊行版明确标为猜想的命题单列。
