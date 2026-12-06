@@ -2,6 +2,7 @@
 
 本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。分级依据为各页列出的证据与影响范围。
 
+- [450 篇核查汇总 PDF](SUMMARY.pdf) · [汇总源稿](SUMMARY.md)
 - [阶段报告 v0.5 PDF](MANUSCRIPT.pdf) · [阶段报告 v0.5 源稿](MANUSCRIPT.md)
 - [完整书目和分卷核查记录](INDEX.md)
 - [全文核查完成的 12 篇记录](FULL-TEXT-REVIEWS.md)
@@ -11,12 +12,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 440 |
-| 其中最高等级为 S、A、B、C | 104、165、161、10 |
+| 已逐处整理并分级 | 442 |
+| 其中最高等级为 S、A、B、C | 104、165、162、11 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 8 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为去重后的 450 篇。[5 篇](SUMMARY.md#4-尚缺原页的条目)缺少关键刊行页版面。另有一篇的[原疑点已排除](paper-0343.md)，一篇的[相关反例已有刊行文献](audit-16.txt#L34)，一篇为上表所列的原文猜想。上表按论文统计，同一篇的多轮核查合并计数。
 
 ## 论文索引
 
@@ -369,6 +370,7 @@
 | 0193 | [The Signless Laplacian Separator of Graphs](paper-0193.md) | [期刊排版 PDF](https://ftp.gwdg.de/pub/EMIS/journals/ELA/ela-articles/articles/vol22_pp151-160.pdf) · [10.13001/1081-3810.1431](https://doi.org/10.13001/1081-3810.1431) | B | 两处根隔离记错了图或下标，另有一个最大度比较需补证。 |
 | 0200 | [On the Characterization of Graphs with Pendent Vertices and Given Nullity](paper-0200.md) | [期刊排版 PDF](https://ftp.gwdg.de/pub/EMIS/journals/ELA/ela-articles/articles/vol18_pp719-734.pdf) · [10.13001/1081-3810.1340](https://doi.org/10.13001/1081-3810.1340) | B | 第 728 页的候选错用四点路径，邻接秩直接给出最小边数和唯一构造。 |
 | 0205 | [线性互补问题的若干注记](paper-0205.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-988.pdf) | B | 定理 4 的一处推导略去 R₀ 假设，等价命题可独立重证。 |
+| 0206 | [δ-强凸函数和几乎 δ-强凸函数的稳定性](paper-0206.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-984.pdf) | B | 式 (3) 的强凸项正确，但刊行构造的下确界可不具凸性 |
 | 0208 | [Laplace-Stieltj变换所定义的零级整函数的增长性](paper-0208.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-526.pdf) | B | 第 12 页首个跳点可跨过第二项，另有一个积分常数符号需纠正。 |
 | 0211 | [平面上有限级随机Dirichlet级数的亏函数](paper-0211.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-659.pdf) | B | 式 (7) 的集合包含有反例，可用有限矩形补足引理 4 的几何估计。 |
 | 0213 | [关联Dirichlet级数的收敛性](paper-0213.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-1216.pdf) | B | 例 1 在 σ=3/4 的最大项应为 exp(1/4)，引理中的 ε 也需限制。 |
@@ -456,6 +458,7 @@
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |
 | 0081 | [Bounds on the bases of irreducible generalized sign pattern matrices](paper-0081.md) | [10.1016/j.laa.2007.07.019](https://doi.org/10.1016/j.laa.2007.07.019) | C | 引理 3.3(2) 的证明末尾写错了带号图的下标。 |
+| 0217 | [关于代数体函数的注记](paper-0217.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-442.pdf) | C | 式 (1) 后一次分支的系数商颠倒，直接代入可核查 |
 | 0283 | [On Properties of Finite-Order Meromorphic Solutions of a Certain Difference Painlevé I Equation](paper-0283.md) | [10.1017/s0004972711002796](https://doi.org/10.1017/s0004972711002796) | C | 式 (3.17) 后引理编号误引，附档另给出全部非恒定有理解。 |
 | 0303 | [On the Difference Counterpart of Brück's Conjecture](paper-0303.md) | [10.1016/s0252-9602(14)60037-0](https://doi.org/10.1016/s0252-9602(14)60037-0) | C | 出版社网页摘要把非周期条件印成恒等，刊行正文使用正确条件 |
 | 0312 | [Value Distribution of Products of Meromorphic Functions and Their Differences](paper-0312.md) | [期刊刊行版](https://citeseerx.ist.psu.edu/document?doi=2c661cbcc1eac00ba06f7acf7cd2022ee3435b0c&repid=rep1&type=pdf#page=1) | C | 式 (4.1) 左端漏印常数，后续推导实际使用修正式 |

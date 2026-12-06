@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 440 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 8 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 442 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，1 篇的原疑点经刊行版面和计算排除，另有 5 篇因关键页版面未取得而暂未定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -213,7 +213,7 @@
 | 0203 | [拟共形映射的偏差定理](paper-0203.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-983.pdf) | 待核对版面 | [原记录第 2788 行](audit-07.txt#L388) |
 | 0204 | [一类二维脉冲泛函微分方程组的振动性](paper-0204.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-986.pdf) | 待核对版面 | [原记录第 2802 行](audit-08.txt#L2) |
 | 0205 | [线性互补问题的若干注记](paper-0205.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-988.pdf) | 已核索引正文 | [原记录第 2809 行](audit-08.txt#L9) |
-| 0206 | [δ-强凸函数和几乎 δ-强凸函数的稳定性](paper-0206.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-984.pdf) | 待核对版面 | [原记录第 2818 行](audit-08.txt#L18) |
+| 0206 | [δ-强凸函数和几乎 δ-强凸函数的稳定性](paper-0206.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-984.pdf) | 刊行 PDF 正文 | [原记录第 2818 行](audit-08.txt#L18) |
 | 0207 | [一类二阶抛物方程不适定问题的 Saint-Venant 原理](paper-0207.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-985.pdf) | 待核对版面 | [原记录第 2827 行](audit-08.txt#L27) |
 | 0208 | [Laplace-Stieltj变换所定义的零级整函数的增长性](paper-0208.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-526.pdf) | 已核索引正文 | [原记录第 2840 行](audit-08.txt#L40) |
 | 0209 | [无限级随机Dirichlet级数的亏函数](paper-0209.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-612.pdf) | 已核索引正文 | [原记录第 2851 行](audit-08.txt#L51) |
@@ -224,7 +224,7 @@
 | 0214 | [代数体函数的增长性](paper-0214.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-705.pdf) | 待核对版面 | [原记录第 2920 行](audit-08.txt#L120) |
 | 0215 | [代数体函数的正规定理（王辉坚、孙道椿，2009）](paper-0215.md) | [期刊出版页](https://journal-n.scnu.edu.cn/article/id/hnsfdxxbzrkxb-313?viewType=citedby-info) | 刊行摘要核对 | [原记录第 2931 行](audit-08.txt#L131) |
 | 0216 | [代数体函数的正规定理（金其余、孙道椿，2007）](paper-0216.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-635.pdf) | 已核索引正文 | [原记录第 2945 行](audit-08.txt#L145) |
-| 0217 | [关于代数体函数的注记](paper-0217.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-442.pdf) | 待核对版面 | [原记录第 2956 行](audit-08.txt#L156) |
+| 0217 | [关于代数体函数的注记](paper-0217.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-442.pdf) | 刊行 PDF 正文 | [原记录第 2956 行](audit-08.txt#L156) |
 | 0218 | [零点，极点和分支点](paper-0218.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-310.pdf) | 待核对版面 | [原记录第 2967 行](audit-08.txt#L167) |
 | 0219 | [亚纯开拓](paper-0219.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-525.pdf) | 已核索引正文 | [原记录第 2978 行](audit-08.txt#L178) |
 | 0220 | [涉及小函数的代数体函数的第二基本定理](paper-0220.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-262.pdf) | 已核索引正文 | [原记录第 2997 行](audit-08.txt#L197) |
@@ -350,7 +350,7 @@
 | 0340 | [On the general atom-bond sum-connectivity index](paper-0340.md) | [10.3934/math.20231210](https://www.aimspress.com/article/doi/10.3934/math.20231210) | 刊行版 | [原记录第 5442 行](audit-14.txt#L242) |
 | 0341 | [A Study of Congruence on (n, m)-semigroup](paper-0341.md) | [10.11648/j.pamj.20170604.13](https://www.sciencepg.com/article/10.11648/j.pamj.20170604.13) | 期刊页面及刊行版 | [原记录第 5460 行](audit-14.txt#L260) |
 | 0342 | [Injective hulls for posemigroups](paper-0342.md) | [10.3176/proc.2014.4.02](https://kirj.ee/public/proceedings_pdf/2014/issue_4/Proc-2014-4-372-378.pdf) | 刊行版 | [原记录第 5472 行](audit-14.txt#L272) |
-| 0343 | On left P-Ehresmann and right Ehresmann semigroups: λ-semidirect products and Zappa-Szép products | [10.15672/hujms.1189391](https://dergipark.org.tr/en/pub/hujms/article/1189391) | 刊行版 | [例 4.14 的原疑点已排除](audit-14.txt#L288) |
+| 0343 | [On left P-Ehresmann and right Ehresmann semigroups: λ-semidirect products and Zappa-Szép products](paper-0343.md) | [10.15672/hujms.1189391](https://dergipark.org.tr/en/pub/hujms/article/1189391) | 刊行版 | [例 4.14 的原疑点已排除](audit-14.txt#L288) |
 | 0344 | [On left restriction semigroups with zero](paper-0344.md) | [10.48129/kjs.16921](https://doi.org/10.48129/kjs.16921) | 刊行版 | [原记录第 5496 行](audit-14.txt#L296) |
 | 0345 | [TK°-Network of Regular Semigroups with Inverse Transversals](paper-0345.md) | [10.18642/jantaa_7100121892](https://doi.org/10.18642/jantaa_7100121892) | 刊行版 | [原记录第 5509 行](audit-14.txt#L309) |
 | 0346 | [Naturally Ordered Transformation Semigroups Preserving an Equivalence Relation and a Cross-section](paper-0346.md) | [10.1142/S100538671100040X](https://doi.org/10.1142/S100538671100040X) | 作者公开的刊行排印版 | [原记录第 5522 行](audit-14.txt#L322) |
