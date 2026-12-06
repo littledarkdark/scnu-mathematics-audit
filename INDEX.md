@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 351 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 97 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 360 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 88 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -298,9 +298,9 @@
 | 0288 | [The Zeros Distribution of Solutions of Higher Order Differential Equations in an Angular Domain](paper-0288.md) | [10.4134/BKMS.2010.47.3.443](https://doi.org/10.4134/BKMS.2010.47.3.443) | 刊行版 | [原记录第 4462 行](audit-12.txt#L62) |
 | 0289 | [复振荡理论中关于超级的角域分布](paper-0289.md) | [刊行 PDF](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051644372.pdf#page=1) | 刊行版 | [原记录第 4478 行](audit-12.txt#L78) |
 | 0290 | [周期系数二阶齐次线性微分方程的次正规解](paper-0290.md) | [10.12386/A2009sxxb0002](https://doi.org/10.12386/A2009sxxb0002) | 期刊目录及扫描版 | [原记录第 4505 行](audit-12.txt#L105) |
-| 0291 | The Hyper Order of Solutions of Second Order Differential Equations and Subnormal Solutions of Periodic Equations | [10.11650/twjm/1500405809](https://doi.org/10.11650/twjm/1500405809) | 核查书目 | [原记录第 4528 行](audit-12.txt#L128) |
+| 0291 | [The Hyper Order of Solutions of Second Order Differential Equations and Subnormal Solutions of Periodic Equations](paper-0291.md) | [10.11650/twjm/1500405809](https://doi.org/10.11650/twjm/1500405809) | 核查书目 | [原记录第 4528 行](audit-12.txt#L128) |
 | 0292 | 高阶线性微分方程的解取小函数的收敛指数 |  | 待核对 | [原记录第 4546 行](audit-12.txt#L146) |
-| 0293 | Numbers of Subnormal Solutions for Higher Order Periodic Differential Equations | [10.1007/s10114-011-8551-y](https://doi.org/10.1007/s10114-011-8551-y) | 两处 DOI 一致 | [原记录第 4560 行](audit-12.txt#L160) |
+| 0293 | [Numbers of Subnormal Solutions for Higher Order Periodic Differential Equations](paper-0293.md) | [10.1007/s10114-011-8551-y](https://doi.org/10.1007/s10114-011-8551-y) | 两处 DOI 一致 | [原记录第 4560 行](audit-12.txt#L160) |
 | 0294 | The Growth of Solutions to Higher Order Differential Equations with Exponential Polynomials as Its Coefficients | [10.1007/s10473-023-0124-5](https://doi.org/10.1007/s10473-023-0124-5) | 两处 DOI 一致 | [原记录第 4581 行](audit-12.txt#L181) |
 | 0295 | Lower order and limiting directions of Julia sets of solutions to second order differential equations | [10.1016/j.jmaa.2024.128204](https://doi.org/10.1016/j.jmaa.2024.128204) | 两处 DOI 一致 | [原记录第 4603 行](audit-12.txt#L203) |
 | 0296 | Entire solutions of higher order differential equations with entire coefficients having the same order | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | 两处 DOI 一致 | [原记录第 4623 行](audit-12.txt#L223) |
@@ -407,18 +407,18 @@
 | 0397 | 某些华罗庚域的Bergman核函数的显式表达 | [10.6054/j.jscnun.2014.02.004](https://doi.org/10.6054/j.jscnun.2014.02.004) | 核查书目 | [原记录第 6323 行](audit-16.txt#L323) |
 | 0398 | [On Eccentric Connectivity Index](paper-0398.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_181-198.pdf) | 刊行版 | [原记录第 6339 行](audit-16.txt#L339) |
 | 0399 | On Randić Indices of Chemical Trees and Chemical Unicyclic Graphs |  | 待核对 | [原记录第 6353 行](audit-16.txt#L353) |
-| 0400 | Edge Szeged Index of Unicyclic Graphs |  | 待核对 | [原记录第 6367 行](audit-16.txt#L367) |
+| 0400 | [Edge Szeged Index of Unicyclic Graphs](paper-0400.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_133-144.pdf) | 刊行版 | [原记录第 6367 行](audit-16.txt#L367) |
 | 0401 | [On Average Eccentricity](paper-0401.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_405-423.pdf) | 刊行版 | [原记录第 6381 行](audit-16.txt#L381) |
 | 0402 | [On Szeged Indices of Unicyclic Graphs](paper-0402.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_113-132.pdf) | 刊行版 | [原记录第 6395 行](audit-16.txt#L395) |
-| 0403 | The (Weighted) Vertex PI Index of Unicyclic Graphs |  | 待核对 | [原记录第 6410 行](audit-17.txt#L10) |
-| 0404 | On the Revised Edge-Szeged Index of Graphs | [10.22052/ijmc.2019.200349.1460](https://doi.org/10.22052/ijmc.2019.200349.1460) | 两处 DOI 一致 | [原记录第 6424 行](audit-17.txt#L24) |
-| 0405 | On the Reduced Sombor Index and Its Applications |  | 待核对 | [原记录第 6436 行](audit-17.txt#L36) |
+| 0403 | [The (Weighted) Vertex PI Index of Unicyclic Graphs](paper-0403.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_383-404.pdf) | 刊行版 | [原记录第 6410 行](audit-17.txt#L10) |
+| 0404 | [On the Revised Edge-Szeged Index of Graphs](paper-0404.md) | [10.22052/ijmc.2019.200349.1460](https://doi.org/10.22052/ijmc.2019.200349.1460) | 两处 DOI 一致 | [原记录第 6424 行](audit-17.txt#L24) |
+| 0405 | [On the Reduced Sombor Index and Its Applications](paper-0405.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_729-753.pdf) | 刊行版 | [原记录第 6436 行](audit-17.txt#L36) |
 | 0406 | On the Balaban Index of Trees |  | 待核对 | [原记录第 6453 行](audit-17.txt#L53) |
-| 0407 | On Sum-Balaban Index |  | 待核对 | [原记录第 6481 行](audit-17.txt#L81) |
+| 0407 | [On Sum-Balaban Index](paper-0407.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20104/volume-104-paper-18.pdf) | 刊行版 | [原记录第 6481 行](audit-17.txt#L81) |
 | 0408 | The Index of Tricyclic Hamiltonian Graphs with Δ(G)=3 |  | 待核对 | [原记录第 6516 行](audit-17.txt#L116) |
-| 0409 | A Note on the Randić Spectral Radius |  | 待核对 | [原记录第 6534 行](audit-17.txt#L134) |
+| 0409 | [A Note on the Randić Spectral Radius](paper-0409.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_913-916.pdf) | 刊行版 | [原记录第 6534 行](audit-17.txt#L134) |
 | 0410 | Distance Spectral Radius of Quasi-Trees |  | 待核对 | [原记录第 6552 行](audit-17.txt#L152) |
-| 0411 | The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set |  | 待核对 | [原记录第 6570 行](audit-17.txt#L170) |
+| 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | 刊行版 | [原记录第 6570 行](audit-17.txt#L170) |
 | 0412 | On Quotient of Geometric–Arithmetic Index and Square of Spectral Radius |  | 待核对 | [原记录第 6596 行](audit-17.txt#L196) |
 | 0413 | The Conjecture About the Comparison for Resolvent Energies of Cycles and Stars |  | 待核对 | [原记录第 6617 行](audit-17.txt#L217) |
 | 0414 | Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs |  | 待核对 | [原记录第 6640 行](audit-17.txt#L240) |
