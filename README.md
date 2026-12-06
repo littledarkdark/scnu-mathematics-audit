@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 383 |
-| 其中最高等级为 S、A、B、C | 88、143、144、8 |
+| 已逐处整理并分级 | 391 |
+| 其中最高等级为 S、A、B、C | 89、147、147、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 65 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 57 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -104,6 +104,7 @@
 | 0397 | [某些华罗庚域的Bergman核函数的显式表达](paper-0397.md) | [10.6054/j.jscnun.2014.02.004](https://doi.org/10.6054/j.jscnun.2014.02.004) | S | 推论 1 少了基域的雅可比因子，单位三球上给出的核函数比值为 4，实际是 16。 |
 | 0405 | [On the Reduced Sombor Index and Its Applications](paper-0405.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_729-753.pdf) | S | 定理 2.9 的上界及取等、推论 4.2–4.3 的链式公式均有反例，已重证修正版。 |
 | 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | S | 六点匹配数二的连通图反驳定理 4 的谱半径上界。已重证分段极值。 |
+| 0417 | [The ABC Index of Trees with Given Degree Sequence](paper-0417.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_137-145.pdf) | S | 全局极小树和全局极大树分别反驳原文的两条叶间路径排序 |
 | 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | S | 一个始终为正的解满足定理 2.2–2.6 的负中立系数判据。另有单区间反例。 |
 | 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | S | 满足原假设的始终负解反驳定理 3.4 与推论 3.7。修正须覆盖负解反射后的非线性。 |
 | 0438 | [The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers](paper-0438.md) | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | S | 允许的参数 A=0、B=−1 使核心尾和除零或发散。负 A 的公式还须按绝对值选择主根。 |
@@ -250,6 +251,10 @@
 | 0407 | [On Sum-Balaban Index](paper-0407.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20104/volume-104-paper-18.pdf) | A | 定理 2.2 的两个分母漏因子 2，四圈给出严格反例。已重证修正上界。 |
 | 0409 | [A Note on the Randić Spectral Radius](paper-0409.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_913-916.pdf) | A | 四顶点路径反驳注记 1 的范数比较，单点图也超出定理 2.1 的适用范围。 |
 | 0410 | [Distance Spectral Radius of Quasi-Trees](paper-0410.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20134/volume-134-paper-15.pdf) | A | 引言对单圈图和双圈图的准树包含关系有反例。删点的准确判据已给出。 |
+| 0415 | [Some Results on Atom–Bond Connectivity Index of Graphs](paper-0415.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n2/match66n2_669-680.pdf) | A | 三角形达到定理 3.3 与 4.6 的边界，刊行取等类均未纳入 |
+| 0418 | [Extremal trees with fixed degree sequence for atom-bond connectivity index](paper-0418.md) | [10.2298/fil1204683x](https://doi.org/10.2298/fil1204683x) | A | 精确极值反例推翻两处分层断言，且广义指数差函数方向有误 |
+| 0419 | [Bounds on Augmented Zagreb Index](paper-0419.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_209-216.pdf) | A | 定理 2.3 的 Δ=2 取等类遗漏所有圈图 |
+| 0420 | [Augmented Zagreb Index of Connected Graphs](paper-0420.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_483-494.pdf) | A | 两条下界取等类分别漏收圈图以及无叶的双圈图 |
 | 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | A | 第 95 页的严格比较在二环链上失败，且遗漏八十一环等号。完整比较由差值多项式给出。 |
 | 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | A | 命题 6 的第三大排序在五阶错误。真实第三名为星，六阶以上的排序可重证。 |
 | 0424 | [The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees](paper-0424.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_603-620.pdf) | A | 定理 4.3 的闭式在二度路径上无定义，定理 5.1 漏掉公共根保留度数的情形。 |
@@ -390,9 +395,12 @@
 | 0399 | [On Randić Indices of Chemical Trees and Chemical Unicyclic Graphs](paper-0399.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n1/match62n1_131-142.pdf) | B | 引理 4 混用分支数和挂接点数。七点图表明原变换可离开候选类。 |
 | 0400 | [Edge Szeged Index of Unicyclic Graphs](paper-0400.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_133-144.pdf) | B | 命题 2 的中间严格比较方向错误。按圈奇偶重做逐边上界可保留排序。 |
 | 0403 | [The (Weighted) Vertex PI Index of Unicyclic Graphs](paper-0403.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_383-404.pdf) | B | 定理 4.1 两个上界的刊行符号反向，定理 3.2 的次小值漏掉三点边界。 |
+| 0406 | [On the Balaban Index of Trees](paper-0406.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20101/volume-101-paper-38.pdf) | B | 七顶点树使双星归约落入被排除的候选，另有距离差超出证明区间 |
+| 0408 | [The Index of Tricyclic Hamiltonian Graphs with Δ(G)=3](paper-0408.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20073/volume-73-paper-20.pdf) | B | 特征多项式差在 2 的右邻域可为负，谱半径比较可在更窄区间重新证明 |
 | 0412 | [On Quotient of Geometric–Arithmetic Index and Square of Spectral Radius](paper-0412.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match85/n1/match85n1_77-86.pdf) | B | 第 79 页把 n≥8 的猜想当成 n≥7 的整段推论。七顶点路径也排除了直接扩展。 |
 | 0413 | [The Conjecture About the Comparison for Resolvent Energies of Cycles and Stars](paper-0413.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_635-641.pdf) | B | 引理 5 的 Euler–Maclaurin 余项少乘 n。用傅里叶级数可重证原主比较。 |
 | 0414 | [Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs](paper-0414.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match84/n3/match84n3_671-690.pdf) | B | 引理 2.7 的中间严格比较漏掉等号边界，四圈加空附路即可复现。 |
+| 0416 | [On Geometric-Arithmetic Indices of (Molecular) Trees, Unicyclic Graphs and Bicyclic Graphs](paper-0416.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n2/match66n2_681-697.pdf) | B | 八顶点双圈图反驳证明中的强制边型，极值排名可用压缩二度链补证 |
 | 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | B | 式 (2.6)–(2.7) 的差值和定理 3.2 的候选归约有误，修正后原前三名成立。 |
 | 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | B | 引理 4 的连通刻画遗漏单点图。已补出生成子图嵌入和极值圈数递推。 |
 | 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | B | 式 (23) 的主修正项少一因子，0.87 的统一下界已被 a=4 反驳。 |

@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 383 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 65 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 391 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 57 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -413,21 +413,21 @@
 | 0403 | [The (Weighted) Vertex PI Index of Unicyclic Graphs](paper-0403.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_383-404.pdf) | 刊行版 | [原记录第 6410 行](audit-17.txt#L10) |
 | 0404 | [On the Revised Edge-Szeged Index of Graphs](paper-0404.md) | [10.22052/ijmc.2019.200349.1460](https://doi.org/10.22052/ijmc.2019.200349.1460) | 两处 DOI 一致 | [原记录第 6424 行](audit-17.txt#L24) |
 | 0405 | [On the Reduced Sombor Index and Its Applications](paper-0405.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_729-753.pdf) | 刊行版 | [原记录第 6436 行](audit-17.txt#L36) |
-| 0406 | On the Balaban Index of Trees |  | 待核对 | [原记录第 6453 行](audit-17.txt#L53) |
+| 0406 | [On the Balaban Index of Trees](paper-0406.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20101/volume-101-paper-38.pdf) | 刊行版 | [原记录第 6453 行](audit-17.txt#L53) |
 | 0407 | [On Sum-Balaban Index](paper-0407.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20104/volume-104-paper-18.pdf) | 刊行版 | [原记录第 6481 行](audit-17.txt#L81) |
-| 0408 | The Index of Tricyclic Hamiltonian Graphs with Δ(G)=3 |  | 待核对 | [原记录第 6516 行](audit-17.txt#L116) |
+| 0408 | [The Index of Tricyclic Hamiltonian Graphs with Δ(G)=3](paper-0408.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20073/volume-73-paper-20.pdf) | 刊行版 | [原记录第 6516 行](audit-17.txt#L116) |
 | 0409 | [A Note on the Randić Spectral Radius](paper-0409.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_913-916.pdf) | 刊行版 | [原记录第 6534 行](audit-17.txt#L134) |
 | 0410 | [Distance Spectral Radius of Quasi-Trees](paper-0410.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20134/volume-134-paper-15.pdf) | 刊行版 | [原记录第 6552 行](audit-17.txt#L152) |
 | 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | 刊行版 | [原记录第 6570 行](audit-17.txt#L170) |
 | 0412 | [On Quotient of Geometric–Arithmetic Index and Square of Spectral Radius](paper-0412.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match85/n1/match85n1_77-86.pdf) | 刊行版 | [原记录第 6596 行](audit-17.txt#L196) |
 | 0413 | [The Conjecture About the Comparison for Resolvent Energies of Cycles and Stars](paper-0413.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_635-641.pdf) | 刊行版 | [原记录第 6617 行](audit-17.txt#L217) |
 | 0414 | [Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs](paper-0414.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match84/n3/match84n3_671-690.pdf) | 刊行版 | [原记录第 6640 行](audit-17.txt#L240) |
-| 0415 | Some Results on Atom–Bond Connectivity Index of Graphs |  | 待核对 | [原记录第 6684 行](audit-17.txt#L284) |
-| 0416 | On Geometric-Arithmetic Indices of (Molecular) Trees, Unicyclic Graphs and Bicyclic Graphs |  | 待核对 | [原记录第 6704 行](audit-17.txt#L304) |
-| 0417 | The ABC Index of Trees with Given Degree Sequence |  | 待核对 | [原记录第 6726 行](audit-17.txt#L326) |
-| 0418 | Extremal trees with fixed degree sequence for atom-bond connectivity index | [10.2298/fil1204683x](https://doi.org/10.2298/fil1204683x) | 两处 DOI 一致 | [原记录第 6744 行](audit-17.txt#L344) |
-| 0419 | Bounds on Augmented Zagreb Index |  | 待核对 | [原记录第 6764 行](audit-17.txt#L364) |
-| 0420 | Augmented Zagreb Index of Connected Graphs |  | 待核对 | [原记录第 6780 行](audit-17.txt#L380) |
+| 0415 | [Some Results on Atom–Bond Connectivity Index of Graphs](paper-0415.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n2/match66n2_669-680.pdf) | 刊行版 | [原记录第 6684 行](audit-17.txt#L284) |
+| 0416 | [On Geometric-Arithmetic Indices of (Molecular) Trees, Unicyclic Graphs and Bicyclic Graphs](paper-0416.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n2/match66n2_681-697.pdf) | 刊行版 | [原记录第 6704 行](audit-17.txt#L304) |
+| 0417 | [The ABC Index of Trees with Given Degree Sequence](paper-0417.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_137-145.pdf) | 刊行版 | [原记录第 6726 行](audit-17.txt#L326) |
+| 0418 | [Extremal trees with fixed degree sequence for atom-bond connectivity index](paper-0418.md) | [10.2298/fil1204683x](https://doi.org/10.2298/fil1204683x) | 两处 DOI 一致 | [原记录第 6744 行](audit-17.txt#L344) |
+| 0419 | [Bounds on Augmented Zagreb Index](paper-0419.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_209-216.pdf) | 刊行版 | [原记录第 6764 行](audit-17.txt#L364) |
+| 0420 | [Augmented Zagreb Index of Connected Graphs](paper-0420.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_483-494.pdf) | 刊行版 | [原记录第 6780 行](audit-17.txt#L380) |
 | 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | 刊行版 | [原记录第 6800 行](audit-17.txt#L400) |
 | 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | 两处 DOI 一致 | [原记录第 6819 行](audit-18.txt#L19) |
 | 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | 两处 DOI 一致 | [原记录第 6835 行](audit-18.txt#L35) |
