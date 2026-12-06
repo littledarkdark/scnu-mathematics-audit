@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 403 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 45 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 411 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 37 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -299,15 +299,15 @@
 | 0289 | [复振荡理论中关于超级的角域分布](paper-0289.md) | [刊行 PDF](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051644372.pdf#page=1) | 刊行版 | [原记录第 4478 行](audit-12.txt#L78) |
 | 0290 | [周期系数二阶齐次线性微分方程的次正规解](paper-0290.md) | [10.12386/A2009sxxb0002](https://doi.org/10.12386/A2009sxxb0002) | 期刊目录及扫描版 | [原记录第 4505 行](audit-12.txt#L105) |
 | 0291 | [The Hyper Order of Solutions of Second Order Differential Equations and Subnormal Solutions of Periodic Equations](paper-0291.md) | [10.11650/twjm/1500405809](https://doi.org/10.11650/twjm/1500405809) | 核查书目 | [原记录第 4528 行](audit-12.txt#L128) |
-| 0292 | 高阶线性微分方程的解取小函数的收敛指数 |  | 待核对 | [原记录第 4546 行](audit-12.txt#L146) |
+| 0292 | [高阶线性微分方程的解取小函数的收敛指数](paper-0292.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-561.pdf#page=3) | 刊行版 | [原记录第 4546 行](audit-12.txt#L146) |
 | 0293 | [Numbers of Subnormal Solutions for Higher Order Periodic Differential Equations](paper-0293.md) | [10.1007/s10114-011-8551-y](https://doi.org/10.1007/s10114-011-8551-y) | 两处 DOI 一致 | [原记录第 4560 行](audit-12.txt#L160) |
-| 0294 | The Growth of Solutions to Higher Order Differential Equations with Exponential Polynomials as Its Coefficients | [10.1007/s10473-023-0124-5](https://doi.org/10.1007/s10473-023-0124-5) | 两处 DOI 一致 | [原记录第 4581 行](audit-12.txt#L181) |
-| 0295 | Lower order and limiting directions of Julia sets of solutions to second order differential equations | [10.1016/j.jmaa.2024.128204](https://doi.org/10.1016/j.jmaa.2024.128204) | 两处 DOI 一致 | [原记录第 4603 行](audit-12.txt#L203) |
-| 0296 | Entire solutions of higher order differential equations with entire coefficients having the same order | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | 两处 DOI 一致 | [原记录第 4623 行](audit-12.txt#L223) |
-| 0297 | Detecting the slowly growing solutions of second order linear difference equations | [10.1007/s10473-025-0306-4](https://doi.org/10.1007/s10473-025-0306-4) | 两处 DOI 一致 | [原记录第 4647 行](audit-12.txt#L247) |
-| 0298 | General Solutions of Some Complex Third-order Differential Equations | [10.11648/j.ajam.20200806.14](https://doi.org/10.11648/j.ajam.20200806.14) | 两处 DOI 一致 | [原记录第 4674 行](audit-12.txt#L274) |
-| 0299 | Characteristic estimation of differential polynomials | [10.1186/s13660-021-02716-6](https://doi.org/10.1186/s13660-021-02716-6) | 两处 DOI 一致 | [原记录第 4687 行](audit-12.txt#L287) |
-| 0300 | Meromorphic Solutions of a Complex Difference Equation of Malmquist Type | [10.4134/bkms.2014.51.6.1735](https://doi.org/10.4134/bkms.2014.51.6.1735) | 两处 DOI 一致 | [原记录第 4702 行](audit-12.txt#L302) |
+| 0294 | [The Growth of Solutions to Higher Order Differential Equations with Exponential Polynomials as Its Coefficients](paper-0294.md) | [10.1007/s10473-023-0124-5](https://doi.org/10.1007/s10473-023-0124-5) | 两处 DOI 一致 | [原记录第 4581 行](audit-12.txt#L181) |
+| 0295 | [Lower order and limiting directions of Julia sets of solutions to second order differential equations](paper-0295.md) | [10.1016/j.jmaa.2024.128204](https://doi.org/10.1016/j.jmaa.2024.128204) | 两处 DOI 一致 | [原记录第 4603 行](audit-12.txt#L203) |
+| 0296 | [Entire solutions of higher order differential equations with entire coefficients having the same order](paper-0296.md) | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | 两处 DOI 一致 | [原记录第 4623 行](audit-12.txt#L223) |
+| 0297 | [Detecting the slowly growing solutions of second order linear difference equations](paper-0297.md) | [10.1007/s10473-025-0306-4](https://doi.org/10.1007/s10473-025-0306-4) | 两处 DOI 一致 | [原记录第 4647 行](audit-12.txt#L247) |
+| 0298 | [General Solutions of Some Complex Third-order Differential Equations](paper-0298.md) | [10.11648/j.ajam.20200806.14](https://doi.org/10.11648/j.ajam.20200806.14) | 两处 DOI 一致 | [原记录第 4674 行](audit-12.txt#L274) |
+| 0299 | [Characteristic estimation of differential polynomials](paper-0299.md) | [10.1186/s13660-021-02716-6](https://doi.org/10.1186/s13660-021-02716-6) | 两处 DOI 一致 | [原记录第 4687 行](audit-12.txt#L287) |
+| 0300 | [Meromorphic Solutions of a Complex Difference Equation of Malmquist Type](paper-0300.md) | [10.4134/bkms.2014.51.6.1735](https://doi.org/10.4134/bkms.2014.51.6.1735) | 两处 DOI 一致 | [原记录第 4702 行](audit-12.txt#L302) |
 | 0301 | On Sharing Values of Meromorphic Functions and Their Differences | [10.1007/s00025-011-0217-7](https://doi.org/10.1007/s00025-011-0217-7) | 两处 DOI 一致 | [原记录第 4722 行](audit-12.txt#L322) |
 | 0302 | Entire Functions and Their Higher Order Differences | [10.11650/tjm.18.2014.3453](https://doi.org/10.11650/tjm.18.2014.3453) | 两处 DOI 一致 | [原记录第 4741 行](audit-12.txt#L341) |
 | 0303 | On the Difference Counterpart of Brück's Conjecture | [10.1016/s0252-9602(14)60037-0](https://doi.org/10.1016/s0252-9602(14)60037-0) | 核查书目 | [原记录第 4763 行](audit-12.txt#L363) |

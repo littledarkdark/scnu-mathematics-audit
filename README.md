@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 403 |
-| 其中最高等级为 S、A、B、C | 92、152、151、8 |
+| 已逐处整理并分级 | 411 |
+| 其中最高等级为 S、A、B、C | 94、154、155、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 45 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 37 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -89,6 +89,8 @@
 | 0280 | [Results on Difference Analogues of Valiron–Mohon’ko Theorem](paper-0280.md) | [10.1155/2013/273040](https://doi.org/10.1155/2013/273040) | S | 式 (7) 在分子为非零常数且分母为一次时有反例。 |
 | 0286 | [Properties of Schwarzian Difference Equations](paper-0286.md) | [刊行 PDF 第 2 页](https://ejde.math.txstate.edu/Volumes/2015/199/lan.pdf#page=2) | S | 定理 1.3(ii) 已证伪。原文算例使三阶差分商恒为零，已给出修订证明。 |
 | 0290 | [周期系数二阶齐次线性微分方程的次正规解](paper-0290.md) | [扫描版第 10 页](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051541351.pdf#page=2) · [10.12386/A2009sxxb0002](https://doi.org/10.12386/A2009sxxb0002) | S | 四个非零多项式满足定理 1.2(i) 的假设，但有非恒定次正规解。 |
+| 0295 | [Lower order and limiting directions of Julia sets of solutions to second order differential equations](paper-0295.md) | [10.1016/j.jmaa.2024.128204](https://doi.org/10.1016/j.jmaa.2024.128204) | S | 显式多项式解及指数解分别推翻定理 1.9 与 1.11 的无限下级结论 |
+| 0296 | [Entire solutions of higher order differential equations with entire coefficients having the same order](paper-0296.md) | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | S | 五阶微分方程的余弦解满足原角度条件，直接推翻定理 2.2 的下级断言 |
 | 0332 | [Cauchy problem for the Lane-Emden heat flow with sign-changing initial data](paper-0332.md) | [10.58997/ejde.2024.66](https://ejde.math.txstate.edu/Volumes/2024/66/abstr.html) | S | Rui Huang、Shanming Ji、Yansheng Ma。定理 1.1(i) 和 3.1(i) 的下界有接口反例，定理 2.4(ii) 的有限时爆破有全局有界反例。 |
 | 0335 | [Additively orthodox semirings with special transversals](paper-0335.md) | [10.3934/math.2022230](https://www.aimspress.com/article/doi/10.3934/math.2022230) | S | 定理 4.2 的刊行条件允许构造出加法不正则的二元素半环，已给出修订构造和证明。 |
 | 0339 | [Maximal first Zagreb index of trees with given Roman domination number](paper-0339.md) | [10.3934/math.2022658](https://www.aimspress.com/article/doi/10.3934/math.2022658) | S | 刊行的十一顶点取等图不具有指定的罗马支配数。精确极值是 48，由四类树达到。 |
@@ -226,6 +228,8 @@
 | 0289 | [复振荡理论中关于超级的角域分布](paper-0289.md) | [刊行 PDF 第 609 页](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051644372.pdf#page=9) | A | 引理 3.1 的同角域估计仍待证明。严格内含角域的估计可修订正超级分支。 |
 | 0291 | [The Hyper Order of Solutions of Second Order Differential Equations and Subnormal Solutions of Periodic Equations](paper-0291.md) | [10.11650/twjm/1500405809](https://doi.org/10.11650/twjm/1500405809) | A | 注 2 的大值点判断有反例，第 624 页据此选择好半径的推导仍需补证。 |
 | 0293 | [Numbers of Subnormal Solutions for Higher Order Periodic Differential Equations](paper-0293.md) | [10.1007/s10114-011-8551-y](https://doi.org/10.1007/s10114-011-8551-y) | A | 注 1 的大值点判断有反例，定理 1、2 的常系数边界需明确。 |
+| 0294 | [The Growth of Solutions to Higher Order Differential Equations with Exponential Polynomials as Its Coefficients](paper-0294.md) | [10.1007/s10473-023-0124-5](https://doi.org/10.1007/s10473-023-0124-5) | A | 指数多项式指标漏计非零低阶项，刊行例 1.11 的解也不满足方程 |
+| 0297 | [Detecting the slowly growing solutions of second order linear difference equations](paper-0297.md) | [10.1007/s10473-025-0306-4](https://doi.org/10.1007/s10473-025-0306-4) | A | 两个三阶差分方程的解都为半级，反驳命题 3.10 的两个次数判据 |
 | 0334 | [The Turán number of P₉ ∪ P₇](paper-0334.md) | [10.1007/s40314-024-02779-3](https://link.springer.com/article/10.1007/s40314-024-02779-3) | A | Xiaona Fang、Lihua You。定理 1.2 的取等图漏掉一个顶点，七顶点反例可直接验证。定理 1.8 已补证。 |
 | 0337 | [Trees with the second-minimal ABC energy](paper-0337.md) | [10.3934/math.20221009](https://www.aimspress.com/article/doi/10.3934/math.20221009) | A | 引理 3.5 漏掉等号树，引理 2.4 的求和下标有误。主定理已重证。 |
 | 0341 | [A Study of Congruence on (n, m)-semigroup](paper-0341.md) | [10.11648/j.pamj.20170604.13](https://www.sciencepg.com/article/10.11648/j.pamj.20170604.13) | A | 三元素半群反驳命题 3.6、推论 3.7、命题 3.8。同余完备格结论已重证。 |
@@ -375,6 +379,10 @@
 | 0284 | [On Properties of Meromorphic Solutions for Difference Painlevé Equations](paper-0284.md) | [10.1186/s13662-015-0463-1](https://doi.org/10.1186/s13662-015-0463-1) | B | 式 (47) 漏保留两个平移极点计数的系数 2。 |
 | 0285 | [On Difference Equations Concerning Schwarzian Equation](paper-0285.md) | [10.1186/s13662-016-1050-9](https://doi.org/10.1186/s13662-016-1050-9) | B | 例 1.1、1.2 的有理式有误，式 (3.3) 前漏计极点抵消，已补证。 |
 | 0288 | [The Zeros Distribution of Solutions of Higher Order Differential Equations in an Angular Domain](paper-0288.md) | [10.4134/BKMS.2010.47.3.443](https://doi.org/10.4134/BKMS.2010.47.3.443) | B | 第 451 页式 (2.22) 混用不同半径，改用同半径估计后可重证。 |
+| 0292 | [高阶线性微分方程的解取小函数的收敛指数](paper-0292.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-561.pdf#page=3) | B | 求导式多加一个导数，整解初值可直接检验该式 |
+| 0298 | [General Solutions of Some Complex Third-order Differential Equations](paper-0298.md) | [10.11648/j.ajam.20200806.14](https://doi.org/10.11648/j.ajam.20200806.14) | B | 共振处声称存在的 Laurent 解并不存在，可用含对数的 Frobenius 递推替换 |
+| 0299 | [Characteristic estimation of differential polynomials](paper-0299.md) | [10.1186/s13660-021-02716-6](https://doi.org/10.1186/s13660-021-02716-6) | B | 式 (32) 将极点计数上界写成等式，一阶增长量无法吸收 |
+| 0300 | [Meromorphic Solutions of a Complex Difference Equation of Malmquist Type](paper-0300.md) | [10.4134/bkms.2014.51.6.1735](https://doi.org/10.4134/bkms.2014.51.6.1735) | B | 乘积的渐近展开漏掉首项抵消后的误差，可用零极点重数补证引理 |
 | 0333 | [Gibbs Dynamics for Fractional Nonlinear Schrödinger Equations with Weak Dispersion](paper-0333.md) | [10.1007/s00220-024-05116-1](https://link.springer.com/article/10.1007/s00220-024-05116-1) | B | Rui Liang、Yuzhao Wang。修正对角项、二阶矩和频率计数，重证定理 1.8 在固定截断参数下的估计。 |
 | 0336 | [Structure of split additively orthodox semirings](paper-0336.md) | [10.3934/math.2022633](https://www.aimspress.com/article/doi/10.3934/math.2022633) | B | 刊行的取逆映射在三元素域上不是分裂截面，已修正截面并补证乘法结构。 |
 | 0338 | [Fermat’s and Catalan’s equations over M₂(ℤ)](paper-0338.md) | [10.3934/math.2023047](https://www.aimspress.com/article/doi/10.3934/math.2023047) | B | 式 (3.19) 的二次因子重数应为一，所给矩阵解仍成立。另补证非标量公共幂的中央化子归约。 |
