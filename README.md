@@ -2,21 +2,21 @@
 
 本仓库收录阶段性数学论文核查报告与证据。每条记录提供期刊出处、问题所在页、可复算的证据及修正结论。分级依据为各页列出的证据与影响范围。
 
-- [论文 PDF](MANUSCRIPT.pdf) · [论文 Markdown 源稿](MANUSCRIPT.md)
+- [阶段报告 v0.5 PDF](MANUSCRIPT.pdf) · [阶段报告 v0.5 源稿](MANUSCRIPT.md)
 - [完整书目和分卷核查记录](INDEX.md)
 - [全文核查完成的 12 篇记录](FULL-TEXT-REVIEWS.md)
 - [可复算示例](verify-cases.mjs)
 
-## 阶段统计
+## 当前核查统计
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 341 |
-| 其中最高等级为 S、A、B、C | 77、129、128、7 |
+| 已逐处整理并分级 | 351 |
+| 其中最高等级为 S、A、B、C | 77、134、133、7 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-完整索引另含尚未逐处分级的工作记录。全校论文总数尚待核定。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 97 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -229,6 +229,11 @@
 | 0374 | [A Laplacian-Energy-Like Invariant of a Graph](paper-0374.md) | [期刊 PDF](https://match.pmf.kg.ac.rs/electronic_versions/Match59/n2/match59n2_355-372.pdf#page=9) | A | 定理 3.3 漏掉星图及单边取等图。定理 4.2 的星图极小值已补证。 |
 | 0375 | [A Survey on the Laplacian–Energy–Like Invariant](paper-0375.md) | [期刊 PDF](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n3/match66_713-730.pdf#page=8) | A | 定理 2.5 漏列单边取等图。定理 2.15 的辅助上界有二阶反例，已修正。 |
 | 0380 | [Note on Hypoenergetic Graphs](paper-0380.md) | [第 495 页，引理 3.3](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n3/match62n3_491-498.pdf#page=5) | A | 附叶完全二部图的零度公式漏掉秩二情形，三顶点路径给出反例。 |
+| 0395 | [一类特殊四面体的性质及其应用](paper-0395.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3478.pdf) | A | 命题 2 的三组无向对棱夹角公式可返回钝角。已重证取绝对值后的正确公式。 |
+| 0401 | [On Average Eccentricity](paper-0401.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_405-423.pdf) | A | 引理 4.5 的严格比较漏掉单点基图。已用路径偏心率重证准确的取等条件。 |
+| 0402 | [On Szeged Indices of Unicyclic Graphs](paper-0402.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_113-132.pdf) | A | 命题 5(ii)(b) 漏列一档极值。十三阶时漏掉第六名 458。 |
+| 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | A | 第 95 页的严格比较在二环链上失败，且遗漏八十一环等号。完整比较由差值多项式给出。 |
+| 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | A | 命题 6 的第三大排序在五阶错误。真实第三名为星，六阶以上的排序可重证。 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0002 | [S-quantale同余的进一步刻画](paper-0002.md) | [10.6054/j.jscnun.2019017](https://doi.org/10.6054/j.jscnun.2019017) | B | 命题 1 的证明把不封闭的集合称为子 S-quantale。已有替代证明。 |
 | 0009 | [Note on the Minimum Bond Incident Degree Indices of k-Cyclic Graphs](paper-0009.md) | [10.46793/match.91-1.255L](https://doi.org/10.46793/match.91-1.255L) | B | 引理 3.2 在 p=1 时不能严格递减，后续应用只需 p>1。 |
@@ -357,6 +362,11 @@
 | 0388 | [Minimal Energy of Bipartite Unicyclic Graphs of a Given Bipartition](paper-0388.md) | [第 386 页，定理 7](https://match.pmf.kg.ac.rs/electronic_versions/Match54/n2/match54n2_379-388.pdf#page=8) | B | 删点后的边数可为 5。二部块的分类重证保留定理，另订正四个能量值。 |
 | 0389 | [On the Sum of Powers of Laplacian Eigenvalues of Bipartite Graphs](paper-0389.md) | [第 1164 页，定理 2](https://dml.cz/bitstream/handle/10338.dmlcz/140814/CzechMathJ_60-2010-4_24.pdf#page=5) · [10.1007/s10587-010-0081-8](https://doi.org/10.1007/s10587-010-0081-8) | B | 证明的单调区间超出实数定义域。非连通图取等说明需要单列 $\alpha=1$。 |
 | 0390 | [Energy of a Graph](paper-0390.md) | [第 114 页，注记 1](https://match.pmf.kg.ac.rs/electronic_versions/Match51/match51_111-118.pdf#page=4) | B | 两条谱函数比较在非空稀疏图上有反例。用迹范数三角不等式补证原能量界。 |
+| 0391 | [Estimating the Modified Hosoya Index](paper-0391.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match52/match52_183-192.pdf) | B | 注记 2、5 的中间比较在稀疏图上反向。两个最终上界均可独立补证。 |
+| 0392 | [Lower Bounds for Energy of Quadrangle-Free Graphs](paper-0392.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match55/n1/match55n1_91-94.pdf) | B | 定理 3 的连续极值被当成固定参数图类的最小值。已补证严格能量界。 |
+| 0393 | [On Minimal Energies of Non-Starlike Trees with Given Number of Pendent Vertices](paper-0393.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n3/match62n3_481-490.pdf) | B | Coulson 积分漏掉因子，定理 2(ii) 有一类无法启动原图操作的树。已补证该分支。 |
+| 0394 | [Maximum Detour Index of Unicyclic Graphs with Given Maximum Degree](paper-0394.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20102/volume-102-paper-16.pdf) | B | 引理 5 的证明漏判退化情形的等号。精确差值补齐该步，原图同构表述成立。 |
+| 0398 | [On Eccentric Connectivity Index](paper-0398.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_181-198.pdf) | B | 命题 8 误用变换引理，命题 9 中两处集合和严格号需修正。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |
 | 0081 | [Bounds on the bases of irreducible generalized sign pattern matrices](paper-0081.md) | [10.1016/j.laa.2007.07.019](https://doi.org/10.1016/j.laa.2007.07.019) | C | 引理 3.3(2) 的证明末尾写错了带号图的下标。 |

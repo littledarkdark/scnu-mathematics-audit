@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 341 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 107 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 351 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 97 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -398,18 +398,18 @@
 | 0388 | [Minimal Energy of Bipartite Unicyclic Graphs of a Given Bipartition](paper-0388.md) | [期刊 PDF](https://match.pmf.kg.ac.rs/electronic_versions/Match54/n2/match54n2_379-388.pdf#page=8) | 刊行版 | [原记录第 6197 行](audit-16.txt#L197) |
 | 0389 | [On the Sum of Powers of Laplacian Eigenvalues of Bipartite Graphs](paper-0389.md) | [10.1007/s10587-010-0081-8](https://doi.org/10.1007/s10587-010-0081-8) | 与 0452 对照同一刊行版 | [原记录第 6214 行](audit-16.txt#L214) |
 | 0390 | [Energy of a Graph](paper-0390.md) | [期刊 PDF](https://match.pmf.kg.ac.rs/electronic_versions/Match51/match51_111-118.pdf#page=4) | 刊行版 | [原记录第 6226 行](audit-16.txt#L226) |
-| 0391 | Estimating the Modified Hosoya Index |  | 待核对 | [原记录第 6239 行](audit-16.txt#L239) |
-| 0392 | Lower Bounds for Energy of Quadrangle-Free Graphs |  | 待核对 | [原记录第 6254 行](audit-16.txt#L254) |
-| 0393 | On Minimal Energies of Non-Starlike Trees with Given Number of Pendent Vertices |  | 待核对 | [原记录第 6268 行](audit-16.txt#L268) |
-| 0394 | Maximum Detour Index of Unicyclic Graphs with Given Maximum Degree |  | 待核对 | [原记录第 6285 行](audit-16.txt#L285) |
-| 0395 | 一类特殊四面体的性质及其应用 |  | 待核对 | [原记录第 6297 行](audit-16.txt#L297) |
+| 0391 | [Estimating the Modified Hosoya Index](paper-0391.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match52/match52_183-192.pdf) | 刊行版 | [原记录第 6239 行](audit-16.txt#L239) |
+| 0392 | [Lower Bounds for Energy of Quadrangle-Free Graphs](paper-0392.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match55/n1/match55n1_91-94.pdf) | 刊行版 | [原记录第 6254 行](audit-16.txt#L254) |
+| 0393 | [On Minimal Energies of Non-Starlike Trees with Given Number of Pendent Vertices](paper-0393.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n3/match62n3_481-490.pdf) | 刊行版 | [原记录第 6268 行](audit-16.txt#L268) |
+| 0394 | [Maximum Detour Index of Unicyclic Graphs with Given Maximum Degree](paper-0394.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20102/volume-102-paper-16.pdf) | 刊行版 | [原记录第 6285 行](audit-16.txt#L285) |
+| 0395 | [一类特殊四面体的性质及其应用](paper-0395.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3478.pdf) | 刊行版 | [原记录第 6297 行](audit-16.txt#L297) |
 | 0396 | 星像函数类的某些子类 |  | 待核对 | [原记录第 6310 行](audit-16.txt#L310) |
 | 0397 | 某些华罗庚域的Bergman核函数的显式表达 | [10.6054/j.jscnun.2014.02.004](https://doi.org/10.6054/j.jscnun.2014.02.004) | 核查书目 | [原记录第 6323 行](audit-16.txt#L323) |
-| 0398 | On Eccentric Connectivity Index |  | 待核对 | [原记录第 6339 行](audit-16.txt#L339) |
+| 0398 | [On Eccentric Connectivity Index](paper-0398.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_181-198.pdf) | 刊行版 | [原记录第 6339 行](audit-16.txt#L339) |
 | 0399 | On Randić Indices of Chemical Trees and Chemical Unicyclic Graphs |  | 待核对 | [原记录第 6353 行](audit-16.txt#L353) |
 | 0400 | Edge Szeged Index of Unicyclic Graphs |  | 待核对 | [原记录第 6367 行](audit-16.txt#L367) |
-| 0401 | On Average Eccentricity |  | 待核对 | [原记录第 6381 行](audit-16.txt#L381) |
-| 0402 | On Szeged Indices of Unicyclic Graphs |  | 待核对 | [原记录第 6395 行](audit-16.txt#L395) |
+| 0401 | [On Average Eccentricity](paper-0401.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_405-423.pdf) | 刊行版 | [原记录第 6381 行](audit-16.txt#L381) |
+| 0402 | [On Szeged Indices of Unicyclic Graphs](paper-0402.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_113-132.pdf) | 刊行版 | [原记录第 6395 行](audit-16.txt#L395) |
 | 0403 | The (Weighted) Vertex PI Index of Unicyclic Graphs |  | 待核对 | [原记录第 6410 行](audit-17.txt#L10) |
 | 0404 | On the Revised Edge-Szeged Index of Graphs | [10.22052/ijmc.2019.200349.1460](https://doi.org/10.22052/ijmc.2019.200349.1460) | 两处 DOI 一致 | [原记录第 6424 行](audit-17.txt#L24) |
 | 0405 | On the Reduced Sombor Index and Its Applications |  | 待核对 | [原记录第 6436 行](audit-17.txt#L36) |
@@ -428,8 +428,8 @@
 | 0418 | Extremal trees with fixed degree sequence for atom-bond connectivity index | [10.2298/fil1204683x](https://doi.org/10.2298/fil1204683x) | 两处 DOI 一致 | [原记录第 6744 行](audit-17.txt#L344) |
 | 0419 | Bounds on Augmented Zagreb Index |  | 待核对 | [原记录第 6764 行](audit-17.txt#L364) |
 | 0420 | Augmented Zagreb Index of Connected Graphs |  | 待核对 | [原记录第 6780 行](audit-17.txt#L380) |
-| 0421 | A Method of Calculating the Edge–Szeged Index of Hexagonal Chain |  | 待核对 | [原记录第 6800 行](audit-17.txt#L400) |
-| 0422 | On Zagreb Eccentricity Indices | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | 两处 DOI 一致 | [原记录第 6819 行](audit-18.txt#L19) |
+| 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | 刊行版 | [原记录第 6800 行](audit-17.txt#L400) |
+| 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | 两处 DOI 一致 | [原记录第 6819 行](audit-18.txt#L19) |
 | 0423 | On the Maximal Eccentric Distance Sums of Graphs | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | 两处 DOI 一致 | [原记录第 6835 行](audit-18.txt#L35) |
 | 0424 | The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees |  | 待核对 | [原记录第 6857 行](audit-18.txt#L57) |
 | 0425 | Practical stability of linear switched impulsive system with time delay |  | 待核对 | [原记录第 6876 行](audit-18.txt#L76) |
