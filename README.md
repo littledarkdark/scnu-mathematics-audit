@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 368 |
-| 其中最高等级为 S、A、B、C | 82、141、137、8 |
+| 已逐处整理并分级 | 374 |
+| 其中最高等级为 S、A、B、C | 85、141、140、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 80 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 74 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -105,6 +105,9 @@
 | 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | S | 六点匹配数二的连通图反驳定理 4 的谱半径上界。已重证分段极值。 |
 | 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | S | 一个始终为正的解满足定理 2.2–2.6 的负中立系数判据。另有单区间反例。 |
 | 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | S | 满足原假设的始终负解反驳定理 3.4 与推论 3.7。修正须覆盖负解反射后的非线性。 |
+| 0438 | [The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers](paper-0438.md) | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | S | 允许的参数 A=0、B=−1 使核心尾和除零或发散。负 A 的公式还须按绝对值选择主根。 |
+| 0441 | [A Matrix Method To Solve Linear Recurrences with Constant Coefficients](paper-0441.md) | [10.1080/00150517.1992.12429378](https://doi.org/10.1080/00150517.1992.12429378) | S | 主公式漏掉整个初值段，推论又把递推系数当成初值。已给出覆盖全部下标的通式。 |
+| 0442 | [Infinite Sums Involving Powers of Gibonacci Polynomials](paper-0442.md) | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | S | 定理 1.2 在 x=0 时给出 0=1/8。推论 4.8 的第二个求和下限也错。 |
 | 0443 | [Injective Systems for Permutation Polynomials over Finite Fields](paper-0443.md) | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | S | 定理 2.8 和推论 3.2 的计数遗漏固定两满射及纤维等势条件。 |
 | 0003 | [一个对称等式的若干研究](paper-0003.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3501.pdf) | A | 定理 5 的充要条件漏掉由一正一负两个立方构成的正整数。 |
 | 0004 | [对一类既约数组的既约限度探究](paper-0004.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3466.pdf#page=2) | A | 定理 6 将三素数乘积数组的极值写成素数原数组的极值。 |
@@ -382,6 +385,9 @@
 | 0400 | [Edge Szeged Index of Unicyclic Graphs](paper-0400.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_133-144.pdf) | B | 命题 2 的中间严格比较方向错误。按圈奇偶重做逐边上界可保留排序。 |
 | 0403 | [The (Weighted) Vertex PI Index of Unicyclic Graphs](paper-0403.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_383-404.pdf) | B | 定理 4.1 两个上界的刊行符号反向，定理 3.2 的次小值漏掉三点边界。 |
 | 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | B | 式 (2.6)–(2.7) 的差值和定理 3.2 的候选归约有误，修正后原前三名成立。 |
+| 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | B | 引理 4 的连通刻画遗漏单点图。已补出生成子图嵌入和极值圈数递推。 |
+| 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | B | 式 (23) 的主修正项少一因子，0.87 的统一下界已被 a=4 反驳。 |
+| 0440 | [Varol’s Permutation and Its Generalization](paper-0440.md) | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | B | 引理 8 把 r₄,₂ 算成 0，实际为 8。压缩连续值对可恢复递推。 |
 | 0450 | [On zero-sum free subsets of length 7](paper-0450.md) | [10.37236/376](https://doi.org/10.37236/376) | B | 第 12 页把不存在的七元素零和自由集报成有限值 26。用群环可直接排除该情形。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |

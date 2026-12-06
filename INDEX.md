@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 368 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 80 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 374 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 74 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -444,12 +444,12 @@
 | 0434 | Critical exponent for the asymptotic behavior of rescaled solutions to the porous medium equation |  | 待核对 | [原记录第 7074 行](audit-18.txt#L274) |
 | 0435 | Kamenev-type oscillation criteria for second-order quasilinear differential equations |  | 待核对 | [原记录第 7099 行](audit-18.txt#L299) |
 | 0436 | Oscillation criteria for second-order neutral differential equations with distributed deviating arguments |  | 待核对 | [原记录第 7122 行](audit-18.txt#L322) |
-| 0437 | On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof | [10.37236/15076](https://doi.org/10.37236/15076) | 两处 DOI 一致 | [原记录第 7144 行](audit-18.txt#L344) |
-| 0438 | The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | 两处 DOI 一致 | [原记录第 7160 行](audit-18.txt#L360) |
-| 0439 | On the Sum of Reciprocal Generalized Fibonacci Numbers | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | 两处 DOI 一致 | [原记录第 7184 行](audit-18.txt#L384) |
-| 0440 | Varol’s Permutation and Its Generalization | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | 两处 DOI 一致 | [原记录第 7209 行](audit-19.txt#L9) |
-| 0441 | A Matrix Method To Solve Linear Recurrences with Constant Coefficients | [10.1080/00150517.1992.12429378](https://doi.org/10.1080/00150517.1992.12429378) | 两处 DOI 一致 | [原记录第 7225 行](audit-19.txt#L25) |
-| 0442 | Infinite Sums Involving Powers of Gibonacci Polynomials | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | 两处 DOI 一致 | [原记录第 7246 行](audit-19.txt#L46) |
+| 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | 两处 DOI 一致 | [原记录第 7144 行](audit-18.txt#L344) |
+| 0438 | [The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers](paper-0438.md) | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | 两处 DOI 一致 | [原记录第 7160 行](audit-18.txt#L360) |
+| 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | 两处 DOI 一致 | [原记录第 7184 行](audit-18.txt#L384) |
+| 0440 | [Varol’s Permutation and Its Generalization](paper-0440.md) | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | 两处 DOI 一致 | [原记录第 7209 行](audit-19.txt#L9) |
+| 0441 | [A Matrix Method To Solve Linear Recurrences with Constant Coefficients](paper-0441.md) | [10.1080/00150517.1992.12429378](https://doi.org/10.1080/00150517.1992.12429378) | 两处 DOI 一致 | [原记录第 7225 行](audit-19.txt#L25) |
+| 0442 | [Infinite Sums Involving Powers of Gibonacci Polynomials](paper-0442.md) | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | 两处 DOI 一致 | [原记录第 7246 行](audit-19.txt#L46) |
 | 0443 | [Injective Systems for Permutation Polynomials over Finite Fields](paper-0443.md) | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | 两处 DOI 一致 | [原记录第 7263 行](audit-19.txt#L63) |
 | 0444 | [On an Infinite Family of Unipotent Sylvester–Kac-like Matrices](paper-0444.md) | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | 两处 DOI 一致 | [原记录第 7281 行](audit-19.txt#L81) |
 | 0445 | (G,F)-points on ℚ-algebraic varieties | [10.7546/nntdm.2025.31.4.747-760](https://doi.org/10.7546/nntdm.2025.31.4.747-760) | 两处 DOI 一致 | [原记录第 7293 行](audit-19.txt#L93) |
