@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 360 |
-| 其中最高等级为 S、A、B、C | 79、139、135、7 |
+| 已逐处整理并分级 | 368 |
+| 其中最高等级为 S、A、B、C | 82、141、137、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 88 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 80 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -103,6 +103,9 @@
 | 0381 | [On Harary Matrix, Harary Index and Harary Energy](paper-0381.md) | [第 822 页，定理 8](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_815-823.pdf#page=8) | S | 定理 7 的能量界在二阶无实值，四顶点路径反驳定理 8。已给出替代界和取等条件。 |
 | 0405 | [On the Reduced Sombor Index and Its Applications](paper-0405.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_729-753.pdf) | S | 定理 2.9 的上界及取等、推论 4.2–4.3 的链式公式均有反例，已重证修正版。 |
 | 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | S | 六点匹配数二的连通图反驳定理 4 的谱半径上界。已重证分段极值。 |
+| 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | S | 一个始终为正的解满足定理 2.2–2.6 的负中立系数判据。另有单区间反例。 |
+| 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | S | 满足原假设的始终负解反驳定理 3.4 与推论 3.7。修正须覆盖负解反射后的非线性。 |
+| 0443 | [Injective Systems for Permutation Polynomials over Finite Fields](paper-0443.md) | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | S | 定理 2.8 和推论 3.2 的计数遗漏固定两满射及纤维等势条件。 |
 | 0003 | [一个对称等式的若干研究](paper-0003.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3501.pdf) | A | 定理 5 的充要条件漏掉由一正一负两个立方构成的正整数。 |
 | 0004 | [对一类既约数组的既约限度探究](paper-0004.md) | [期刊 PDF](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3466.pdf#page=2) | A | 定理 6 将三素数乘积数组的极值写成素数原数组的极值。 |
 | 0007 | [Hankel determinants, Fekete-Szegö inequality, and estimates of initial coefficients for certain subclasses of analytic functions](paper-0007.md) | [10.3934/math.2024314](https://doi.org/10.3934/math.2024314) | A | 四阶 Hankel 估计依赖的系数公式有反例，最终上界待重证。 |
@@ -241,6 +244,8 @@
 | 0409 | [A Note on the Randić Spectral Radius](paper-0409.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_913-916.pdf) | A | 四顶点路径反驳注记 1 的范数比较，单点图也超出定理 2.1 的适用范围。 |
 | 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | A | 第 95 页的严格比较在二环链上失败，且遗漏八十一环等号。完整比较由差值多项式给出。 |
 | 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | A | 命题 6 的第三大排序在五阶错误。真实第三名为星，六阶以上的排序可重证。 |
+| 0424 | [The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees](paper-0424.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_603-620.pdf) | A | 定理 4.3 的闭式在二度路径上无定义，定理 5.1 漏掉公共根保留度数的情形。 |
+| 0425 | [Practical stability of linear switched impulsive system with time delay](paper-0425.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2014/262/li.pdf) | A | 引理 3.4 的原条件允许结论取等，须把比较假设覆盖整个滞后窗口。 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0002 | [S-quantale同余的进一步刻画](paper-0002.md) | [10.6054/j.jscnun.2019017](https://doi.org/10.6054/j.jscnun.2019017) | B | 命题 1 的证明把不封闭的集合称为子 S-quantale。已有替代证明。 |
 | 0009 | [Note on the Minimum Bond Incident Degree Indices of k-Cyclic Graphs](paper-0009.md) | [10.46793/match.91-1.255L](https://doi.org/10.46793/match.91-1.255L) | B | 引理 3.2 在 p=1 时不能严格递减，后续应用只需 p>1。 |
@@ -376,6 +381,8 @@
 | 0398 | [On Eccentric Connectivity Index](paper-0398.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_181-198.pdf) | B | 命题 8 误用变换引理，命题 9 中两处集合和严格号需修正。 |
 | 0400 | [Edge Szeged Index of Unicyclic Graphs](paper-0400.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_133-144.pdf) | B | 命题 2 的中间严格比较方向错误。按圈奇偶重做逐边上界可保留排序。 |
 | 0403 | [The (Weighted) Vertex PI Index of Unicyclic Graphs](paper-0403.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_383-404.pdf) | B | 定理 4.1 两个上界的刊行符号反向，定理 3.2 的次小值漏掉三点边界。 |
+| 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | B | 式 (2.6)–(2.7) 的差值和定理 3.2 的候选归约有误，修正后原前三名成立。 |
+| 0450 | [On zero-sum free subsets of length 7](paper-0450.md) | [10.37236/376](https://doi.org/10.37236/376) | B | 第 12 页把不存在的七元素零和自由集报成有限值 26。用群环可直接排除该情形。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |
 | 0081 | [Bounds on the bases of irreducible generalized sign pattern matrices](paper-0081.md) | [10.1016/j.laa.2007.07.019](https://doi.org/10.1016/j.laa.2007.07.019) | C | 引理 3.3(2) 的证明末尾写错了带号图的下标。 |
@@ -384,6 +391,7 @@
 | 0384 | [Minimal Energies of Bipartite Bicyclic Graphs](paper-0384.md) | [第 394 页，表 1](https://match.pmf.kg.ac.rs/electronic_versions/Match59/n2/match59n2_381-396.pdf#page=14) | C | 零系数列应标为 $k\ge5$，两张基础图的 $b_4$ 分别为 8 和 22。 |
 | 0386 | [Bounds for the Schultz Molecular Topological Index](paper-0386.md) | [第 193 页，定理 7](https://match.pmf.kg.ac.rs/electronic_versions/Match56/n1/match56n1_189-194.pdf#page=5) | C | 上界在单点图出现 $0/0$。第 190 页的严格下界在同一图上取等。 |
 | 0387 | [Bipartite Bicyclic Graphs with Large Energies](paper-0387.md) | [第 423 页，引理 2.5](https://match.pmf.kg.ac.rs/electronic_versions/Match61/n2/match61n2_419-442.pdf#page=5) | C | 比较图从六阶开始定义。另修订引理 5.5 的基础图排除条件。 |
+| 0444 | [On an Infinite Family of Unipotent Sylvester–Kac-like Matrices](paper-0444.md) | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | C | Pascal 矩阵的三角方向写反。按元素定义使用上三角矩阵即可保留相似结论。 |
 
 ## 分级标准
 

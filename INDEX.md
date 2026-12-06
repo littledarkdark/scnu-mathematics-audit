@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 360 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 88 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 368 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 80 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -430,11 +430,11 @@
 | 0420 | Augmented Zagreb Index of Connected Graphs |  | 待核对 | [原记录第 6780 行](audit-17.txt#L380) |
 | 0421 | [A Method of Calculating the Edge–Szeged Index of Hexagonal Chain](paper-0421.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_91-96.pdf) | 刊行版 | [原记录第 6800 行](audit-17.txt#L400) |
 | 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | 两处 DOI 一致 | [原记录第 6819 行](audit-18.txt#L19) |
-| 0423 | On the Maximal Eccentric Distance Sums of Graphs | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | 两处 DOI 一致 | [原记录第 6835 行](audit-18.txt#L35) |
-| 0424 | The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees |  | 待核对 | [原记录第 6857 行](audit-18.txt#L57) |
-| 0425 | Practical stability of linear switched impulsive system with time delay |  | 待核对 | [原记录第 6876 行](audit-18.txt#L76) |
-| 0426 | Interval oscillation of second-order Emden-Fowler neutral delay differential equations |  | 待核对 | [原记录第 6892 行](audit-18.txt#L92) |
-| 0427 | Oscillation criteria for impulsive dynamic equations on time scales |  | 待核对 | [原记录第 6915 行](audit-18.txt#L115) |
+| 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | 两处 DOI 一致 | [原记录第 6835 行](audit-18.txt#L35) |
+| 0424 | [The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees](paper-0424.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_603-620.pdf) | 刊行版 | [原记录第 6857 行](audit-18.txt#L57) |
+| 0425 | [Practical stability of linear switched impulsive system with time delay](paper-0425.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2014/262/li.pdf) | 刊行版 | [原记录第 6876 行](audit-18.txt#L76) |
+| 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | 刊行版 | [原记录第 6892 行](audit-18.txt#L92) |
+| 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | 刊行版 | [原记录第 6915 行](audit-18.txt#L115) |
 | 0428 | Complete classification of self-similar solutions for singular polytropic filtration equations | [10.58997/ejde.2025.63](https://doi.org/10.58997/ejde.2025.63) | 两处 DOI 一致 | [原记录第 6938 行](audit-18.txt#L138) |
 | 0429 | Complicated asymptotic behavior of solutions to doubly nonlinear diffusion equation in unbounded spaces | [10.58997/ejde.2025.108](https://doi.org/10.58997/ejde.2025.108) | 两处 DOI 一致 | [原记录第 6959 行](audit-18.txt#L159) |
 | 0430 | Complicated asymptotic behavior of solutions for a porous medium equation with nonlinear sources | [10.1186/1687-2770-2013-35](https://doi.org/10.1186/1687-2770-2013-35) | 两处 DOI 一致 | [原记录第 6981 行](audit-18.txt#L181) |
@@ -450,14 +450,14 @@
 | 0440 | Varol’s Permutation and Its Generalization | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | 两处 DOI 一致 | [原记录第 7209 行](audit-19.txt#L9) |
 | 0441 | A Matrix Method To Solve Linear Recurrences with Constant Coefficients | [10.1080/00150517.1992.12429378](https://doi.org/10.1080/00150517.1992.12429378) | 两处 DOI 一致 | [原记录第 7225 行](audit-19.txt#L25) |
 | 0442 | Infinite Sums Involving Powers of Gibonacci Polynomials | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | 两处 DOI 一致 | [原记录第 7246 行](audit-19.txt#L46) |
-| 0443 | Injective Systems for Permutation Polynomials over Finite Fields | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | 两处 DOI 一致 | [原记录第 7263 行](audit-19.txt#L63) |
-| 0444 | On an Infinite Family of Unipotent Sylvester–Kac-like Matrices | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | 两处 DOI 一致 | [原记录第 7281 行](audit-19.txt#L81) |
+| 0443 | [Injective Systems for Permutation Polynomials over Finite Fields](paper-0443.md) | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | 两处 DOI 一致 | [原记录第 7263 行](audit-19.txt#L63) |
+| 0444 | [On an Infinite Family of Unipotent Sylvester–Kac-like Matrices](paper-0444.md) | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | 两处 DOI 一致 | [原记录第 7281 行](audit-19.txt#L81) |
 | 0445 | (G,F)-points on ℚ-algebraic varieties | [10.7546/nntdm.2025.31.4.747-760](https://doi.org/10.7546/nntdm.2025.31.4.747-760) | 两处 DOI 一致 | [原记录第 7293 行](audit-19.txt#L93) |
 | 0446 | Combined bounds for the standard and generalized singular value decompositions | [10.1553/etna_vol65s500](https://doi.org/10.1553/etna_vol65s500) | 两处 DOI 一致 | [原记录第 7360 行](audit-19.txt#L160) |
 | 0447 | On sequences without short zero-sum subsequences | [10.37236/11963](https://doi.org/10.37236/11963) | 两处 DOI 一致 | [原记录第 7394 行](audit-19.txt#L194) |
 | 0448 | A Generalization of Graham’s Conjecture | [10.37236/5189](https://doi.org/10.37236/5189) | 两处 DOI 一致 | [原记录第 7427 行](audit-19.txt#L227) |
 | 0449 | Flag-transitive point-primitive symmetric (v,k,λ) designs with bounded k | [10.37236/9335](https://doi.org/10.37236/9335) | 核查书目 | [原记录第 7462 行](audit-19.txt#L262) |
-| 0450 | On zero-sum free subsets of length 7 | [10.37236/376](https://doi.org/10.37236/376) | 两处 DOI 一致 | [原记录第 7516 行](audit-19.txt#L316) |
+| 0450 | [On zero-sum free subsets of length 7](paper-0450.md) | [10.37236/376](https://doi.org/10.37236/376) | 两处 DOI 一致 | [原记录第 7516 行](audit-19.txt#L316) |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | 两处 DOI 一致 | [原记录第 7548 行](audit-19.txt#L348) |
 | 0452 → 0389 | On the sum of powers of Laplacian eigenvalues of bipartite graphs | [10.1007/s10587-010-0081-8](https://doi.org/10.1007/s10587-010-0081-8) | 两处 DOI 一致 | [原记录第 7568 行](audit-19.txt#L368) |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | 两处 DOI 一致 | [原记录第 7590 行](audit-19.txt#L390) |
