@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 400 |
-| 其中最高等级为 S、A、B、C | 92、151、149、8 |
+| 已逐处整理并分级 | 403 |
+| 其中最高等级为 S、A、B、C | 92、152、151、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 48 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 45 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -266,6 +266,7 @@
 | 0431 | [Complicated asymptotic behavior exponents for solutions of the evolution p-Laplacian equation with absorption](paper-0431.md) | [10.1186/s13661-017-0806-9](https://doi.org/10.1186/s13661-017-0806-9) | A | 齐次初值反驳纯扩散衰减界，另有一个声称有限的时间积分发散 |
 | 0432 | [Remark on the Cauchy problem for the evolution p-Laplacian equation](paper-0432.md) | [10.1186/s13660-017-1449-1](https://doi.org/10.1186/s13660-017-1449-1) | A | 定理 3.3 的时间尺度、局部截断等式以及周期点构造均有反例 |
 | 0435 | [Kamenev-type oscillation criteria for second-order quasilinear differential equations](paper-0435.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2005/27/xu.pdf) | A | 算例 3.2 可有处处为正的解，连同对角线连续性的核条件使判据空置 |
+| 0448 | [A Generalization of Graham’s Conjecture](paper-0448.md) | [10.37236/5189](https://doi.org/10.37236/5189) | A | 定理 5 分类表漏掉一个七项循环群实例，可按正文修正指数 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0002 | [S-quantale同余的进一步刻画](paper-0002.md) | [10.6054/j.jscnun.2019017](https://doi.org/10.6054/j.jscnun.2019017) | B | 命题 1 的证明把不封闭的集合称为子 S-quantale。已有替代证明。 |
 | 0009 | [Note on the Minimum Bond Incident Degree Indices of k-Cyclic Graphs](paper-0009.md) | [10.46793/match.91-1.255L](https://doi.org/10.46793/match.91-1.255L) | B | 引理 3.2 在 p=1 时不能严格递减，后续应用只需 p>1。 |
@@ -414,6 +415,8 @@
 | 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | B | 引理 4 的连通刻画遗漏单点图。已补出生成子图嵌入和极值圈数递推。 |
 | 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | B | 式 (23) 的主修正项少一因子，0.87 的统一下界已被 a=4 反驳。 |
 | 0440 | [Varol’s Permutation and Its Generalization](paper-0440.md) | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | B | 引理 8 把 r₄,₂ 算成 0，实际为 8。压缩连续值对可恢复递推。 |
+| 0447 | [On sequences without short zero-sum subsequences](paper-0447.md) | [10.37236/11963](https://doi.org/10.37236/11963) | B | 引理 12 的刊行条件恒不成立，引理 16 的一条证明断言也有反例 |
+| 0449 | [Flag-transitive point-primitive symmetric (v,k,λ) designs with bounded k](paper-0449.md) | [10.37236/9335](https://doi.org/10.37236/9335) | B | 单群目录漏列，积作用表中的整除排除与若干证明步骤有误 |
 | 0450 | [On zero-sum free subsets of length 7](paper-0450.md) | [10.37236/376](https://doi.org/10.37236/376) | B | 第 12 页把不存在的七元素零和自由集报成有限值 26。用群环可直接排除该情形。 |
 | 0453 | [On the general sum-connectivity index of trees](paper-0453.md) | [10.1016/j.aml.2010.10.038](https://doi.org/10.1016/j.aml.2010.10.038) | B | 引言误用路径公式，导致两顶点情形的上界错误。 |
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |

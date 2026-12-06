@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 400 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 48 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 403 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 45 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -454,9 +454,9 @@
 | 0444 | [On an Infinite Family of Unipotent Sylvester–Kac-like Matrices](paper-0444.md) | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | 两处 DOI 一致 | [原记录第 7281 行](audit-19.txt#L81) |
 | 0445 | [(G,F)-points on ℚ-algebraic varieties](paper-0445.md) | [10.7546/nntdm.2025.31.4.747-760](https://doi.org/10.7546/nntdm.2025.31.4.747-760) | 两处 DOI 一致 | [原记录第 7293 行](audit-19.txt#L93) |
 | 0446 | [Combined bounds for the standard and generalized singular value decompositions](paper-0446.md) | [10.1553/etna_vol65s500](https://doi.org/10.1553/etna_vol65s500) | 两处 DOI 一致 | [原记录第 7360 行](audit-19.txt#L160) |
-| 0447 | On sequences without short zero-sum subsequences | [10.37236/11963](https://doi.org/10.37236/11963) | 两处 DOI 一致 | [原记录第 7394 行](audit-19.txt#L194) |
-| 0448 | A Generalization of Graham’s Conjecture | [10.37236/5189](https://doi.org/10.37236/5189) | 两处 DOI 一致 | [原记录第 7427 行](audit-19.txt#L227) |
-| 0449 | Flag-transitive point-primitive symmetric (v,k,λ) designs with bounded k | [10.37236/9335](https://doi.org/10.37236/9335) | 核查书目 | [原记录第 7462 行](audit-19.txt#L262) |
+| 0447 | [On sequences without short zero-sum subsequences](paper-0447.md) | [10.37236/11963](https://doi.org/10.37236/11963) | 两处 DOI 一致 | [原记录第 7394 行](audit-19.txt#L194) |
+| 0448 | [A Generalization of Graham’s Conjecture](paper-0448.md) | [10.37236/5189](https://doi.org/10.37236/5189) | 两处 DOI 一致 | [原记录第 7427 行](audit-19.txt#L227) |
+| 0449 | [Flag-transitive point-primitive symmetric (v,k,λ) designs with bounded k](paper-0449.md) | [10.37236/9335](https://doi.org/10.37236/9335) | 核查书目 | [原记录第 7462 行](audit-19.txt#L262) |
 | 0450 | [On zero-sum free subsets of length 7](paper-0450.md) | [10.37236/376](https://doi.org/10.37236/376) | 两处 DOI 一致 | [原记录第 7516 行](audit-19.txt#L316) |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | 两处 DOI 一致 | [原记录第 7548 行](audit-19.txt#L348) |
 | 0452 → 0389 | On the sum of powers of Laplacian eigenvalues of bipartite graphs | [10.1007/s10587-010-0081-8](https://doi.org/10.1007/s10587-010-0081-8) | 两处 DOI 一致 | [原记录第 7568 行](audit-19.txt#L368) |
