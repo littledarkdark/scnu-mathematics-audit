@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 411 |
-| 其中最高等级为 S、A、B、C | 94、154、155、8 |
+| 已逐处整理并分级 | 424 |
+| 其中最高等级为 S、A、B、C | 96、160、158、10 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 37 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 24 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -91,6 +91,8 @@
 | 0290 | [周期系数二阶齐次线性微分方程的次正规解](paper-0290.md) | [扫描版第 10 页](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051541351.pdf#page=2) · [10.12386/A2009sxxb0002](https://doi.org/10.12386/A2009sxxb0002) | S | 四个非零多项式满足定理 1.2(i) 的假设，但有非恒定次正规解。 |
 | 0295 | [Lower order and limiting directions of Julia sets of solutions to second order differential equations](paper-0295.md) | [10.1016/j.jmaa.2024.128204](https://doi.org/10.1016/j.jmaa.2024.128204) | S | 显式多项式解及指数解分别推翻定理 1.9 与 1.11 的无限下级结论 |
 | 0296 | [Entire solutions of higher order differential equations with entire coefficients having the same order](paper-0296.md) | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | S | 五阶微分方程的余弦解满足原角度条件，直接推翻定理 2.2 的下级断言 |
+| 0302 | [Entire Functions and Their Higher Order Differences](paper-0302.md) | [10.11650/tjm.18.2014.3453](https://doi.org/10.11650/tjm.18.2014.3453) | S | 半级整函数与两个同级目标满足定理 1.1，却反驳其指数表示 |
+| 0304 | [Properties on Solutions of Some q-Difference Equations](paper-0304.md) | [10.1007/s10114-010-8339-5](https://doi.org/10.1007/s10114-010-8339-5) | S | 主导指数项可为零，线性解同时反驳定理 3 和 6 的增长级结论 |
 | 0332 | [Cauchy problem for the Lane-Emden heat flow with sign-changing initial data](paper-0332.md) | [10.58997/ejde.2024.66](https://ejde.math.txstate.edu/Volumes/2024/66/abstr.html) | S | Rui Huang、Shanming Ji、Yansheng Ma。定理 1.1(i) 和 3.1(i) 的下界有接口反例，定理 2.4(ii) 的有限时爆破有全局有界反例。 |
 | 0335 | [Additively orthodox semirings with special transversals](paper-0335.md) | [10.3934/math.2022230](https://www.aimspress.com/article/doi/10.3934/math.2022230) | S | 定理 4.2 的刊行条件允许构造出加法不正则的二元素半环，已给出修订构造和证明。 |
 | 0339 | [Maximal first Zagreb index of trees with given Roman domination number](paper-0339.md) | [10.3934/math.2022658](https://www.aimspress.com/article/doi/10.3934/math.2022658) | S | 刊行的十一顶点取等图不具有指定的罗马支配数。精确极值是 48，由四类树达到。 |
@@ -230,6 +232,12 @@
 | 0293 | [Numbers of Subnormal Solutions for Higher Order Periodic Differential Equations](paper-0293.md) | [10.1007/s10114-011-8551-y](https://doi.org/10.1007/s10114-011-8551-y) | A | 注 1 的大值点判断有反例，定理 1、2 的常系数边界需明确。 |
 | 0294 | [The Growth of Solutions to Higher Order Differential Equations with Exponential Polynomials as Its Coefficients](paper-0294.md) | [10.1007/s10473-023-0124-5](https://doi.org/10.1007/s10473-023-0124-5) | A | 指数多项式指标漏计非零低阶项，刊行例 1.11 的解也不满足方程 |
 | 0297 | [Detecting the slowly growing solutions of second order linear difference equations](paper-0297.md) | [10.1007/s10473-025-0306-4](https://doi.org/10.1007/s10473-025-0306-4) | A | 两个三阶差分方程的解都为半级，反驳命题 3.10 的两个次数判据 |
+| 0301 | [On Sharing Values of Meromorphic Functions and Their Differences](paper-0301.md) | [10.1007/s00025-011-0217-7](https://doi.org/10.1007/s00025-011-0217-7) | A | 注 1.1 漏掉非周期条件，周期边界使差分恒零 |
+| 0305 | [Meromorphic Solutions of Some q-Difference Equations](paper-0305.md) | [10.4134/bkms.2011.48.6.1303](https://doi.org/10.4134/bkms.2011.48.6.1303) | A | 低一级的无穷型右端不能推出解为无穷型，两条推论均有精确反例 |
+| 0308 | [Fixed points of meromorphic functions and of their differences and shifts](paper-0308.md) | [10.4064/ap109-2-4](https://doi.org/10.4064/ap109-2-4) | A | 定理 1.1 允许差分等于恒等映射，使不动点计数失去定义 |
+| 0310 | [复域差分和差分方程的研究](paper-0310.md) | [期刊刊行版](https://journal.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3226.pdf#page=4) | A | 综述中的有理解漏掉极限常数，另有衰减次数符号反置 |
+| 0311 | [Properties of differences of meromorphic functions](paper-0311.md) | [10.1007/s10587-011-0008-z](https://doi.org/10.1007/s10587-011-0008-z) | A | 零多项式目标使定理 2 的差分零点指数等式失败 |
+| 0314 | [Entire Solutions of Certain Types of Delay Differential Equations](paper-0314.md) | [10.1007/s11401-025-0049-5](https://doi.org/10.1007/s11401-025-0049-5) | A | 刊行算例未满足方程，注 3.1 对亚纯解的扩张也有显式反例 |
 | 0334 | [The Turán number of P₉ ∪ P₇](paper-0334.md) | [10.1007/s40314-024-02779-3](https://link.springer.com/article/10.1007/s40314-024-02779-3) | A | Xiaona Fang、Lihua You。定理 1.2 的取等图漏掉一个顶点，七顶点反例可直接验证。定理 1.8 已补证。 |
 | 0337 | [Trees with the second-minimal ABC energy](paper-0337.md) | [10.3934/math.20221009](https://www.aimspress.com/article/doi/10.3934/math.20221009) | A | 引理 3.5 漏掉等号树，引理 2.4 的求和下标有误。主定理已重证。 |
 | 0341 | [A Study of Congruence on (n, m)-semigroup](paper-0341.md) | [10.11648/j.pamj.20170604.13](https://www.sciencepg.com/article/10.11648/j.pamj.20170604.13) | A | 三元素半群反驳命题 3.6、推论 3.7、命题 3.8。同余完备格结论已重证。 |
@@ -383,6 +391,9 @@
 | 0298 | [General Solutions of Some Complex Third-order Differential Equations](paper-0298.md) | [10.11648/j.ajam.20200806.14](https://doi.org/10.11648/j.ajam.20200806.14) | B | 共振处声称存在的 Laurent 解并不存在，可用含对数的 Frobenius 递推替换 |
 | 0299 | [Characteristic estimation of differential polynomials](paper-0299.md) | [10.1186/s13660-021-02716-6](https://doi.org/10.1186/s13660-021-02716-6) | B | 式 (32) 将极点计数上界写成等式，一阶增长量无法吸收 |
 | 0300 | [Meromorphic Solutions of a Complex Difference Equation of Malmquist Type](paper-0300.md) | [10.4134/bkms.2014.51.6.1735](https://doi.org/10.4134/bkms.2014.51.6.1735) | B | 乘积的渐近展开漏掉首项抵消后的误差，可用零极点重数补证引理 |
+| 0307 | [Fixed Points of Meromorphic Solutions for Some Difference Equations](paper-0307.md) | [10.1155/2013/496096](https://doi.org/10.1155/2013/496096) | B | 第 5 页两个有理恒等式缺少因子和括号，可直接代入反驳 |
+| 0309 | [The Growth of Difference Equations and Differential Equations](paper-0309.md) | [10.1007/s10473-021-0608-0](https://doi.org/10.1007/s10473-021-0608-0) | B | 中心指标定义的比较号和证明所限的实首项系数均有错误 |
+| 0313 | [一类差分 Painlevé I 方程的值分布](paper-0313.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092621976.pdf) | B | 证明的指数展开漏常数，平移后的同半径极点计数也不成立 |
 | 0333 | [Gibbs Dynamics for Fractional Nonlinear Schrödinger Equations with Weak Dispersion](paper-0333.md) | [10.1007/s00220-024-05116-1](https://link.springer.com/article/10.1007/s00220-024-05116-1) | B | Rui Liang、Yuzhao Wang。修正对角项、二阶矩和频率计数，重证定理 1.8 在固定截断参数下的估计。 |
 | 0336 | [Structure of split additively orthodox semirings](paper-0336.md) | [10.3934/math.2022633](https://www.aimspress.com/article/doi/10.3934/math.2022633) | B | 刊行的取逆映射在三元素域上不是分裂截面，已修正截面并补证乘法结构。 |
 | 0338 | [Fermat’s and Catalan’s equations over M₂(ℤ)](paper-0338.md) | [10.3934/math.2023047](https://www.aimspress.com/article/doi/10.3934/math.2023047) | B | 式 (3.19) 的二次因子重数应为一，所给矩阵解仍成立。另补证非标量公共幂的中央化子归约。 |
@@ -430,6 +441,8 @@
 | 0016 | [Note on the Spectra of Steiner Distance Hypermatrices](paper-0016.md) | [10.37236/12850](https://doi.org/10.37236/12850) | C | 摘要把三顶点边界排除在外，正文定理已含该情形。 |
 | 0081 | [Bounds on the bases of irreducible generalized sign pattern matrices](paper-0081.md) | [10.1016/j.laa.2007.07.019](https://doi.org/10.1016/j.laa.2007.07.019) | C | 引理 3.3(2) 的证明末尾写错了带号图的下标。 |
 | 0283 | [On Properties of Finite-Order Meromorphic Solutions of a Certain Difference Painlevé I Equation](paper-0283.md) | [10.1017/s0004972711002796](https://doi.org/10.1017/s0004972711002796) | C | 式 (3.17) 后引理编号误引，附档另给出全部非恒定有理解。 |
+| 0303 | [On the Difference Counterpart of Brück's Conjecture](paper-0303.md) | [10.1016/s0252-9602(14)60037-0](https://doi.org/10.1016/s0252-9602(14)60037-0) | C | 出版社网页摘要把非周期条件印成恒等，刊行正文使用正确条件 |
+| 0312 | [Value Distribution of Products of Meromorphic Functions and Their Differences](paper-0312.md) | [期刊刊行版](https://citeseerx.ist.psu.edu/document?doi=2c661cbcc1eac00ba06f7acf7cd2022ee3435b0c&repid=rep1&type=pdf#page=1) | C | 式 (4.1) 左端漏印常数，后续推导实际使用修正式 |
 | 0378 | [E–L Equienergetic Graphs](paper-0378.md) | [第 973 页，扩张图定义](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n3/match66_971-976.pdf#page=3) | C | 扩张定义的第二端点下标有误，修订后无限族结论成立。 |
 | 0384 | [Minimal Energies of Bipartite Bicyclic Graphs](paper-0384.md) | [第 394 页，表 1](https://match.pmf.kg.ac.rs/electronic_versions/Match59/n2/match59n2_381-396.pdf#page=14) | C | 零系数列应标为 $k\ge5$，两张基础图的 $b_4$ 分别为 8 和 22。 |
 | 0386 | [Bounds for the Schultz Molecular Topological Index](paper-0386.md) | [第 193 页，定理 7](https://match.pmf.kg.ac.rs/electronic_versions/Match56/n1/match56n1_189-194.pdf#page=5) | C | 上界在单点图出现 $0/0$。第 190 页的严格下界在同一图上取等。 |

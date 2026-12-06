@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 411 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 37 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 424 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 24 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -308,20 +308,20 @@
 | 0298 | [General Solutions of Some Complex Third-order Differential Equations](paper-0298.md) | [10.11648/j.ajam.20200806.14](https://doi.org/10.11648/j.ajam.20200806.14) | 两处 DOI 一致 | [原记录第 4674 行](audit-12.txt#L274) |
 | 0299 | [Characteristic estimation of differential polynomials](paper-0299.md) | [10.1186/s13660-021-02716-6](https://doi.org/10.1186/s13660-021-02716-6) | 两处 DOI 一致 | [原记录第 4687 行](audit-12.txt#L287) |
 | 0300 | [Meromorphic Solutions of a Complex Difference Equation of Malmquist Type](paper-0300.md) | [10.4134/bkms.2014.51.6.1735](https://doi.org/10.4134/bkms.2014.51.6.1735) | 两处 DOI 一致 | [原记录第 4702 行](audit-12.txt#L302) |
-| 0301 | On Sharing Values of Meromorphic Functions and Their Differences | [10.1007/s00025-011-0217-7](https://doi.org/10.1007/s00025-011-0217-7) | 两处 DOI 一致 | [原记录第 4722 行](audit-12.txt#L322) |
-| 0302 | Entire Functions and Their Higher Order Differences | [10.11650/tjm.18.2014.3453](https://doi.org/10.11650/tjm.18.2014.3453) | 两处 DOI 一致 | [原记录第 4741 行](audit-12.txt#L341) |
-| 0303 | On the Difference Counterpart of Brück's Conjecture | [10.1016/s0252-9602(14)60037-0](https://doi.org/10.1016/s0252-9602(14)60037-0) | 核查书目 | [原记录第 4763 行](audit-12.txt#L363) |
-| 0304 | Properties on Solutions of Some q-Difference Equations | [10.1007/s10114-010-8339-5](https://doi.org/10.1007/s10114-010-8339-5) | 两处 DOI 一致 | [原记录第 4780 行](audit-12.txt#L380) |
-| 0305 | Meromorphic Solutions of Some q-Difference Equations | [10.4134/bkms.2011.48.6.1303](https://doi.org/10.4134/bkms.2011.48.6.1303) | 两处 DOI 一致 | [原记录第 4793 行](audit-12.txt#L393) |
+| 0301 | [On Sharing Values of Meromorphic Functions and Their Differences](paper-0301.md) | [10.1007/s00025-011-0217-7](https://doi.org/10.1007/s00025-011-0217-7) | 两处 DOI 一致 | [原记录第 4722 行](audit-12.txt#L322) |
+| 0302 | [Entire Functions and Their Higher Order Differences](paper-0302.md) | [10.11650/tjm.18.2014.3453](https://doi.org/10.11650/tjm.18.2014.3453) | 两处 DOI 一致 | [原记录第 4741 行](audit-12.txt#L341) |
+| 0303 | [On the Difference Counterpart of Brück's Conjecture](paper-0303.md) | [10.1016/s0252-9602(14)60037-0](https://doi.org/10.1016/s0252-9602(14)60037-0) | 核查书目 | [原记录第 4763 行](audit-12.txt#L363) |
+| 0304 | [Properties on Solutions of Some q-Difference Equations](paper-0304.md) | [10.1007/s10114-010-8339-5](https://doi.org/10.1007/s10114-010-8339-5) | 两处 DOI 一致 | [原记录第 4780 行](audit-12.txt#L380) |
+| 0305 | [Meromorphic Solutions of Some q-Difference Equations](paper-0305.md) | [10.4134/bkms.2011.48.6.1303](https://doi.org/10.4134/bkms.2011.48.6.1303) | 两处 DOI 一致 | [原记录第 4793 行](audit-12.txt#L393) |
 | 0306 → 0270 | The zeros of difference of meromorphic solutions for the difference Riccati equation | [10.1186/s13662-015-0668-3](https://doi.org/10.1186/s13662-015-0668-3) | 核查书目 | [原记录第 4813 行](audit-13.txt#L13) |
-| 0307 | Fixed Points of Meromorphic Solutions for Some Difference Equations | [10.1155/2013/496096](https://doi.org/10.1155/2013/496096) | 两处 DOI 一致 | [原记录第 4827 行](audit-13.txt#L27) |
-| 0308 | Fixed points of meromorphic functions and of their differences and shifts | [10.4064/ap109-2-4](https://doi.org/10.4064/ap109-2-4) | 两处 DOI 一致 | [原记录第 4846 行](audit-13.txt#L46) |
-| 0309 | The Growth of Difference Equations and Differential Equations | [10.1007/s10473-021-0608-0](https://doi.org/10.1007/s10473-021-0608-0) | 两处 DOI 一致 | [原记录第 4871 行](audit-13.txt#L71) |
-| 0310 | 复域差分和差分方程的研究 |  | 待核对 | [原记录第 4890 行](audit-13.txt#L90) |
-| 0311 | Properties of differences of meromorphic functions | [10.1007/s10587-011-0008-z](https://doi.org/10.1007/s10587-011-0008-z) | 两处 DOI 一致 | [原记录第 4906 行](audit-13.txt#L106) |
-| 0312 | Value Distribution of Products of Meromorphic Functions and Their Differences |  | 待核对 | [原记录第 4925 行](audit-13.txt#L125) |
-| 0313 | 一类差分 Painlevé I 方程的值分布 |  | 待核对 | [原记录第 4940 行](audit-13.txt#L140) |
-| 0314 | Entire Solutions of Certain Types of Delay Differential Equations | [10.1007/s11401-025-0049-5](https://doi.org/10.1007/s11401-025-0049-5) | 两处 DOI 一致 | [原记录第 4958 行](audit-13.txt#L158) |
+| 0307 | [Fixed Points of Meromorphic Solutions for Some Difference Equations](paper-0307.md) | [10.1155/2013/496096](https://doi.org/10.1155/2013/496096) | 两处 DOI 一致 | [原记录第 4827 行](audit-13.txt#L27) |
+| 0308 | [Fixed points of meromorphic functions and of their differences and shifts](paper-0308.md) | [10.4064/ap109-2-4](https://doi.org/10.4064/ap109-2-4) | 两处 DOI 一致 | [原记录第 4846 行](audit-13.txt#L46) |
+| 0309 | [The Growth of Difference Equations and Differential Equations](paper-0309.md) | [10.1007/s10473-021-0608-0](https://doi.org/10.1007/s10473-021-0608-0) | 两处 DOI 一致 | [原记录第 4871 行](audit-13.txt#L71) |
+| 0310 | [复域差分和差分方程的研究](paper-0310.md) | [期刊刊行版](https://journal.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3226.pdf#page=4) | 刊行版 | [原记录第 4890 行](audit-13.txt#L90) |
+| 0311 | [Properties of differences of meromorphic functions](paper-0311.md) | [10.1007/s10587-011-0008-z](https://doi.org/10.1007/s10587-011-0008-z) | 两处 DOI 一致 | [原记录第 4906 行](audit-13.txt#L106) |
+| 0312 | [Value Distribution of Products of Meromorphic Functions and Their Differences](paper-0312.md) | [期刊刊行版](https://citeseerx.ist.psu.edu/document?doi=2c661cbcc1eac00ba06f7acf7cd2022ee3435b0c&repid=rep1&type=pdf#page=1) | 刊行版 | [原记录第 4925 行](audit-13.txt#L125) |
+| 0313 | [一类差分 Painlevé I 方程的值分布](paper-0313.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092621976.pdf) | 刊行版 | [原记录第 4940 行](audit-13.txt#L140) |
+| 0314 | [Entire Solutions of Certain Types of Delay Differential Equations](paper-0314.md) | [10.1007/s11401-025-0049-5](https://doi.org/10.1007/s11401-025-0049-5) | 两处 DOI 一致 | [原记录第 4958 行](audit-13.txt#L158) |
 | 0315 → 0242 | [周期系数高阶线性微分方程的次正规解](paper-0242.md) | [期刊 PDF](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051334282.pdf) | 2010 年第 1 期 5–8 页 | [原记录第 4978 行](audit-13.txt#L178) |
 | 0316 | 亚纯函数的因子分解 |  | 待核对 | [原记录第 4996 行](audit-13.txt#L196) |
 | 0317 | 无限级 Dirichlet 级数的增长性 |  | 待核对 | [原记录第 5009 行](audit-13.txt#L209) |
