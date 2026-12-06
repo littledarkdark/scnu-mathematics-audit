@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 424 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 24 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 440 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 8 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -323,22 +323,22 @@
 | 0313 | [一类差分 Painlevé I 方程的值分布](paper-0313.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092621976.pdf) | 刊行版 | [原记录第 4940 行](audit-13.txt#L140) |
 | 0314 | [Entire Solutions of Certain Types of Delay Differential Equations](paper-0314.md) | [10.1007/s11401-025-0049-5](https://doi.org/10.1007/s11401-025-0049-5) | 两处 DOI 一致 | [原记录第 4958 行](audit-13.txt#L158) |
 | 0315 → 0242 | [周期系数高阶线性微分方程的次正规解](paper-0242.md) | [期刊 PDF](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051334282.pdf) | 2010 年第 1 期 5–8 页 | [原记录第 4978 行](audit-13.txt#L178) |
-| 0316 | 亚纯函数的因子分解 |  | 待核对 | [原记录第 4996 行](audit-13.txt#L196) |
-| 0317 | 无限级 Dirichlet 级数的增长性 |  | 待核对 | [原记录第 5009 行](audit-13.txt#L209) |
-| 0318 | 零级亚纯函数与多项式的复合函数的对数导数引理及其应用 |  | 待核对 | [原记录第 5028 行](audit-13.txt#L228) |
-| 0319 | Some Properties on Complex Functional Difference Equations | [10.1155/2014/283895](https://doi.org/10.1155/2014/283895) | 两处 DOI 一致 | [原记录第 5049 行](audit-13.txt#L249) |
-| 0320 | 亚纯函数的差分多项式 |  | 核查书目有多个候选 DOI | [原记录第 5073 行](audit-13.txt#L273) |
-| 0321 | The Zeros Distribution of Hyper Solutions of Higher Order Differential Equations in Angular Domain |  | 待核对 | [原记录第 5092 行](audit-13.txt#L292) |
-| 0322 | Picard Values of Entire Functions and Their Differences | [10.1007/s00009-025-02838-x](https://doi.org/10.1007/s00009-025-02838-x) | 两处 DOI 一致 | [原记录第 5110 行](audit-13.txt#L310) |
-| 0323 | f^n(z)+f^m(z+c)=e^(Az+B) 的有限级亚纯解 |  | 待核对 | [原记录第 5129 行](audit-13.txt#L329) |
-| 0324 | 一类微分差分方程的整函数解 | [10.12386/a2021sxxb0040](https://doi.org/10.12386/a2021sxxb0040) | 核查书目 | [原记录第 5146 行](audit-13.txt#L346) |
-| 0325 | Hopf Bifurcation and Hybrid Control of a Delayed Diffusive Semi-Ratio-Dependent Predator-Prey Model | [10.3934/math.20241434](https://doi.org/10.3934/math.20241434) | 两处 DOI 一致 | [原记录第 5162 行](audit-13.txt#L362) |
-| 0326 | An Efficient Numerical Method for Solving a Class of Nonlinear Fractional Differential Equations and Error Estimates | [10.3390/math12121824](https://doi.org/10.3390/math12121824) | 两处 DOI 一致 | [原记录第 5178 行](audit-13.txt#L378) |
-| 0327 | Generalized Jacobi Spectral Galerkin Method for Fractional-Order Volterra Integro-Differential Equations with Weakly Singular Kernels | [10.4208/jcm.2209-m2022-0129](https://doi.org/10.4208/jcm.2209-m2022-0129) | 两处 DOI 一致 | [原记录第 5201 行](audit-14.txt#L1) |
-| 0328 | A Trust-Region Method for Solving Truncated Complex Singular Value Decomposition | [10.4208/jcm.2211-m2021-0043](https://doi.org/10.4208/jcm.2211-m2021-0043) | 两处 DOI 一致 | [原记录第 5214 行](audit-14.txt#L14) |
-| 0329 | Disproof of a Conjecture on the Edge Mostar Index | [10.61091/um121-03](https://doi.org/10.61091/um121-03) | 两处 DOI 一致 | [原记录第 5233 行](audit-14.txt#L33) |
-| 0330 | Spectral sufficient conditions for graph factors containing any edge | [10.1051/ro/2024153](https://doi.org/10.1051/ro/2024153) | 两处 DOI 一致 | [原记录第 5257 行](audit-14.txt#L57) |
-| 0331 | Spectral extrema of graphs: Forbidden star-path forests | [10.1016/j.disc.2024.114351](https://doi.org/10.1016/j.disc.2024.114351) | 两处 DOI 一致 | [原记录第 5271 行](audit-14.txt#L71) |
+| 0316 | [亚纯函数的因子分解](paper-0316.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051717183.pdf) | 刊行版 | [原记录第 4996 行](audit-13.txt#L196) |
+| 0317 | [无限级 Dirichlet 级数的增长性](paper-0317.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092553542.pdf) | 刊行版 | [原记录第 5009 行](audit-13.txt#L209) |
+| 0318 | [零级亚纯函数与多项式的复合函数的对数导数引理及其应用](paper-0318.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827044426240.pdf) | 刊行版 | [原记录第 5028 行](audit-13.txt#L228) |
+| 0319 | [Some Properties on Complex Functional Difference Equations](paper-0319.md) | [10.1155/2014/283895](https://doi.org/10.1155/2014/283895) | 两处 DOI 一致 | [原记录第 5049 行](audit-13.txt#L249) |
+| 0320 | [亚纯函数的差分多项式](paper-0320.md) | [期刊刊行版](https://camath.fudan.edu.cn/camacn/ch/reader/create_pdf.aspx?file_no=40A202&flag=1) | 刊行版 | [原记录第 5073 行](audit-13.txt#L273) |
+| 0321 | [The Zeros Distribution of Hyper Solutions of Higher Order Differential Equations in Angular Domain](paper-0321.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051135651.pdf) | 刊行版 | [原记录第 5092 行](audit-13.txt#L292) |
+| 0322 | [Picard Values of Entire Functions and Their Differences](paper-0322.md) | [10.1007/s00009-025-02838-x](https://doi.org/10.1007/s00009-025-02838-x) | 两处 DOI 一致 | [原记录第 5110 行](audit-13.txt#L310) |
+| 0323 | [f^n(z)+f^m(z+c)=e^(Az+B) 的有限级亚纯解](paper-0323.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827044229509.pdf) | 刊行版 | [原记录第 5129 行](audit-13.txt#L329) |
+| 0324 | [一类微分差分方程的整函数解](paper-0324.md) | [10.12386/a2021sxxb0040](https://doi.org/10.12386/a2021sxxb0040) | 核查书目 | [原记录第 5146 行](audit-13.txt#L346) |
+| 0325 | [Hopf Bifurcation and Hybrid Control of a Delayed Diffusive Semi-Ratio-Dependent Predator-Prey Model](paper-0325.md) | [10.3934/math.20241434](https://doi.org/10.3934/math.20241434) | 两处 DOI 一致 | [原记录第 5162 行](audit-13.txt#L362) |
+| 0326 | [An Efficient Numerical Method for Solving a Class of Nonlinear Fractional Differential Equations and Error Estimates](paper-0326.md) | [10.3390/math12121824](https://doi.org/10.3390/math12121824) | 两处 DOI 一致 | [原记录第 5178 行](audit-13.txt#L378) |
+| 0327 | [Generalized Jacobi Spectral Galerkin Method for Fractional-Order Volterra Integro-Differential Equations with Weakly Singular Kernels](paper-0327.md) | [10.4208/jcm.2209-m2022-0129](https://doi.org/10.4208/jcm.2209-m2022-0129) | 两处 DOI 一致 | [原记录第 5201 行](audit-14.txt#L1) |
+| 0328 | [A Trust-Region Method for Solving Truncated Complex Singular Value Decomposition](paper-0328.md) | [10.4208/jcm.2211-m2021-0043](https://doi.org/10.4208/jcm.2211-m2021-0043) | 两处 DOI 一致 | [原记录第 5214 行](audit-14.txt#L14) |
+| 0329 | [Disproof of a Conjecture on the Edge Mostar Index](paper-0329.md) | [10.61091/um121-03](https://doi.org/10.61091/um121-03) | 两处 DOI 一致 | [原记录第 5233 行](audit-14.txt#L33) |
+| 0330 | [Spectral sufficient conditions for graph factors containing any edge](paper-0330.md) | [10.1051/ro/2024153](https://doi.org/10.1051/ro/2024153) | 两处 DOI 一致 | [原记录第 5257 行](audit-14.txt#L57) |
+| 0331 | [Spectral extrema of graphs: Forbidden star-path forests](paper-0331.md) | [10.1016/j.disc.2024.114351](https://doi.org/10.1016/j.disc.2024.114351) | 两处 DOI 一致 | [原记录第 5271 行](audit-14.txt#L71) |
 | 0332 | [Cauchy problem for the Lane-Emden heat flow with sign-changing initial data](paper-0332.md) | [10.58997/ejde.2024.66](https://ejde.math.txstate.edu/Volumes/2024/66/abstr.html) | 刊行版 | [原记录第 5293 行](audit-14.txt#L93) |
 | 0333 | [Gibbs Dynamics for Fractional Nonlinear Schrödinger Equations with Weak Dispersion](paper-0333.md) | [10.1007/s00220-024-05116-1](https://link.springer.com/article/10.1007/s00220-024-05116-1) | 刊行版 | [原记录第 5318 行](audit-14.txt#L118) |
 | 0334 | [The Turán number of P₉ ∪ P₇](paper-0334.md) | [10.1007/s40314-024-02779-3](https://link.springer.com/article/10.1007/s40314-024-02779-3) | 刊行版 | [原记录第 5337 行](audit-14.txt#L137) |

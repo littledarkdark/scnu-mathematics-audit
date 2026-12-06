@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 424 |
-| 其中最高等级为 S、A、B、C | 96、160、158、10 |
+| 已逐处整理并分级 | 440 |
+| 其中最高等级为 S、A、B、C | 104、165、161、10 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 24 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 8 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -93,6 +93,14 @@
 | 0296 | [Entire solutions of higher order differential equations with entire coefficients having the same order](paper-0296.md) | [10.1007/s10473-024-0119-x](https://doi.org/10.1007/s10473-024-0119-x) | S | 五阶微分方程的余弦解满足原角度条件，直接推翻定理 2.2 的下级断言 |
 | 0302 | [Entire Functions and Their Higher Order Differences](paper-0302.md) | [10.11650/tjm.18.2014.3453](https://doi.org/10.11650/tjm.18.2014.3453) | S | 半级整函数与两个同级目标满足定理 1.1，却反驳其指数表示 |
 | 0304 | [Properties on Solutions of Some q-Difference Equations](paper-0304.md) | [10.1007/s10114-010-8339-5](https://doi.org/10.1007/s10114-010-8339-5) | S | 主导指数项可为零，线性解同时反驳定理 3 和 6 的增长级结论 |
+| 0316 | [亚纯函数的因子分解](paper-0316.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051717183.pdf) | S | 有限级复合函数的极点全部为实数，直接反驳定理 1 的拟素性 |
+| 0319 | [Some Properties on Complex Functional Difference Equations](paper-0319.md) | [10.1155/2014/283895](https://doi.org/10.1155/2014/283895) | S | 四族互不重合的极点令右侧有理次数达 16，反驳定理 14 |
+| 0323 | [f^n(z)+f^m(z+c)=e^(Az+B) 的有限级亚纯解](paper-0323.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827044229509.pdf) | S | 一次分支错误限制平移参数，等幂分支的不存在断言也被指数解推翻 |
+| 0325 | [Hopf Bifurcation and Hybrid Control of a Delayed Diffusive Semi-Ratio-Dependent Predator-Prey Model](paper-0325.md) | [10.3934/math.20241434](https://doi.org/10.3934/math.20241434) | S | 满足刊行假设的平衡点在零时滞就已不稳定 |
+| 0326 | [An Efficient Numerical Method for Solving a Class of Nonlinear Fractional Differential Equations and Error Estimates](paper-0326.md) | [10.3390/math12121824](https://doi.org/10.3390/math12121824) | S | 唯一可解的原初值问题可产生无解矩系统，另有唯一离散解违反误差界 |
+| 0327 | [Generalized Jacobi Spectral Galerkin Method for Fractional-Order Volterra Integro-Differential Equations with Weakly Singular Kernels](paper-0327.md) | [10.4208/jcm.2209-m2022-0129](https://doi.org/10.4208/jcm.2209-m2022-0129) | S | 连续 Riemann–Liouville 方程强制普通初值为零，刊行设定允许非零值 |
+| 0328 | [A Trust-Region Method for Solving Truncated Complex Singular Value Decomposition](paper-0328.md) | [10.4208/jcm.2211-m2021-0043](https://doi.org/10.4208/jcm.2211-m2021-0043) | S | 截断阈值重根导致无穷多个极小点，复情形正定 Hessian 假设也无实例 |
+| 0330 | [Spectral sufficient conditions for graph factors containing any edge](paper-0330.md) | [10.1051/ro/2024153](https://doi.org/10.1051/ro/2024153) | S | k=1 时两种谱半径均严格超过阈值，一条指定边却进不了完美匹配 |
 | 0332 | [Cauchy problem for the Lane-Emden heat flow with sign-changing initial data](paper-0332.md) | [10.58997/ejde.2024.66](https://ejde.math.txstate.edu/Volumes/2024/66/abstr.html) | S | Rui Huang、Shanming Ji、Yansheng Ma。定理 1.1(i) 和 3.1(i) 的下界有接口反例，定理 2.4(ii) 的有限时爆破有全局有界反例。 |
 | 0335 | [Additively orthodox semirings with special transversals](paper-0335.md) | [10.3934/math.2022230](https://www.aimspress.com/article/doi/10.3934/math.2022230) | S | 定理 4.2 的刊行条件允许构造出加法不正则的二元素半环，已给出修订构造和证明。 |
 | 0339 | [Maximal first Zagreb index of trees with given Roman domination number](paper-0339.md) | [10.3934/math.2022658](https://www.aimspress.com/article/doi/10.3934/math.2022658) | S | 刊行的十一顶点取等图不具有指定的罗马支配数。精确极值是 48，由四类树达到。 |
@@ -238,6 +246,11 @@
 | 0310 | [复域差分和差分方程的研究](paper-0310.md) | [期刊刊行版](https://journal.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3226.pdf#page=4) | A | 综述中的有理解漏掉极限常数，另有衰减次数符号反置 |
 | 0311 | [Properties of differences of meromorphic functions](paper-0311.md) | [10.1007/s10587-011-0008-z](https://doi.org/10.1007/s10587-011-0008-z) | A | 零多项式目标使定理 2 的差分零点指数等式失败 |
 | 0314 | [Entire Solutions of Certain Types of Delay Differential Equations](paper-0314.md) | [10.1007/s11401-025-0049-5](https://doi.org/10.1007/s11401-025-0049-5) | A | 刊行算例未满足方程，注 3.1 对亚纯解的扩张也有显式反例 |
+| 0317 | [无限级 Dirichlet 级数的增长性](paper-0317.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092553542.pdf) | A | 显式正系数级数给增长比 1，定理 2(a) 的下界却为 e |
+| 0322 | [Picard Values of Entire Functions and Their Differences](paper-0322.md) | [10.1007/s00009-025-02838-x](https://doi.org/10.1007/s00009-025-02838-x) | A | 偶函数参数可使所有奇阶差分无零点，推论也漏掉 n=1 |
+| 0324 | [一类微分差分方程的整函数解](paper-0324.md) | [10.12386/a2021sxxb0040](https://doi.org/10.12386/a2021sxxb0040) | A | 多项式反驳引理 2.5，定理 3.1 的非零多项式项也有反例 |
+| 0329 | [Disproof of a Conjecture on the Edge Mostar Index](paper-0329.md) | [10.61091/um121-03](https://doi.org/10.61091/um121-03) | A | 定理 1.2 把最大值的取等图写错，移接引理也有小图反例 |
+| 0331 | [Spectral extrema of graphs: Forbidden star-path forests](paper-0331.md) | [10.1016/j.disc.2024.114351](https://doi.org/10.1016/j.disc.2024.114351) | A | 定理 1.9 的禁图下标小一位，所列极值图含原禁图 |
 | 0334 | [The Turán number of P₉ ∪ P₇](paper-0334.md) | [10.1007/s40314-024-02779-3](https://link.springer.com/article/10.1007/s40314-024-02779-3) | A | Xiaona Fang、Lihua You。定理 1.2 的取等图漏掉一个顶点，七顶点反例可直接验证。定理 1.8 已补证。 |
 | 0337 | [Trees with the second-minimal ABC energy](paper-0337.md) | [10.3934/math.20221009](https://www.aimspress.com/article/doi/10.3934/math.20221009) | A | 引理 3.5 漏掉等号树，引理 2.4 的求和下标有误。主定理已重证。 |
 | 0341 | [A Study of Congruence on (n, m)-semigroup](paper-0341.md) | [10.11648/j.pamj.20170604.13](https://www.sciencepg.com/article/10.11648/j.pamj.20170604.13) | A | 三元素半群反驳命题 3.6、推论 3.7、命题 3.8。同余完备格结论已重证。 |
@@ -394,6 +407,9 @@
 | 0307 | [Fixed Points of Meromorphic Solutions for Some Difference Equations](paper-0307.md) | [10.1155/2013/496096](https://doi.org/10.1155/2013/496096) | B | 第 5 页两个有理恒等式缺少因子和括号，可直接代入反驳 |
 | 0309 | [The Growth of Difference Equations and Differential Equations](paper-0309.md) | [10.1007/s10473-021-0608-0](https://doi.org/10.1007/s10473-021-0608-0) | B | 中心指标定义的比较号和证明所限的实首项系数均有错误 |
 | 0313 | [一类差分 Painlevé I 方程的值分布](paper-0313.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827092621976.pdf) | B | 证明的指数展开漏常数，平移后的同半径极点计数也不成立 |
+| 0318 | [零级亚纯函数与多项式的复合函数的对数导数引理及其应用](paper-0318.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827044426240.pdf) | B | 复合函数的全半径特征上界和无误差极点计数均有反例 |
+| 0320 | [亚纯函数的差分多项式](paper-0320.md) | [期刊刊行版](https://camath.fudan.edu.cn/camacn/ch/reader/create_pdf.aspx?file_no=40A202&flag=1) | B | 差分项抵消使刊行极点扣除公式漏一整族，另有展开漏混合项 |
+| 0321 | [The Zeros Distribution of Hyper Solutions of Higher Order Differential Equations in Angular Domain](paper-0321.md) | [期刊刊行版](https://statics.scnu.edu.cn/pics/userfiles/2021/0827/20210827051135651.pdf) | B | 角域计数的分部积分端项应完全抵消，可用放大半径补证 |
 | 0333 | [Gibbs Dynamics for Fractional Nonlinear Schrödinger Equations with Weak Dispersion](paper-0333.md) | [10.1007/s00220-024-05116-1](https://link.springer.com/article/10.1007/s00220-024-05116-1) | B | Rui Liang、Yuzhao Wang。修正对角项、二阶矩和频率计数，重证定理 1.8 在固定截断参数下的估计。 |
 | 0336 | [Structure of split additively orthodox semirings](paper-0336.md) | [10.3934/math.2022633](https://www.aimspress.com/article/doi/10.3934/math.2022633) | B | 刊行的取逆映射在三元素域上不是分裂截面，已修正截面并补证乘法结构。 |
 | 0338 | [Fermat’s and Catalan’s equations over M₂(ℤ)](paper-0338.md) | [10.3934/math.2023047](https://www.aimspress.com/article/doi/10.3934/math.2023047) | B | 式 (3.19) 的二次因子重数应为一，所给矩阵解仍成立。另补证非标量公共幂的中央化子归约。 |
