@@ -11,12 +11,12 @@
 
 | 本版公开核查状态 | 篇数 |
 | --- | ---: |
-| 已逐处整理并分级 | 391 |
-| 其中最高等级为 S、A、B、C | 89、147、147、8 |
+| 已逐处整理并分级 | 400 |
+| 其中最高等级为 S、A、B、C | 92、151、149、8 |
 | [仅涉及刊行猜想的反例](paper-0385.md) | 1 |
 | 全文已核完，未发现影响数学结论的错误 | 12 |
 
-本次核查范围为完整索引中去重后的 450 篇，其中 57 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
+本次核查范围为完整索引中去重后的 450 篇，其中 48 篇仍待逐处复核与定级。上表按论文统计，同一篇论文的多轮核查合并计数。
 
 ## 论文索引
 
@@ -107,6 +107,9 @@
 | 0417 | [The ABC Index of Trees with Given Degree Sequence](paper-0417.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n1/match68n1_137-145.pdf) | S | 全局极小树和全局极大树分别反驳原文的两条叶间路径排序 |
 | 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | S | 一个始终为正的解满足定理 2.2–2.6 的负中立系数判据。另有单区间反例。 |
 | 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | S | 满足原假设的始终负解反驳定理 3.4 与推论 3.7。修正须覆盖负解反射后的非线性。 |
+| 0428 | [Complete classification of self-similar solutions for singular polytropic filtration equations](paper-0428.md) | [10.58997/ejde.2025.63](https://doi.org/10.58997/ejde.2025.63) | S | 穿孔域上的有界剖面在原点不可正则延拓，反驳定理 3.2(ii) |
+| 0429 | [Complicated asymptotic behavior of solutions to doubly nonlinear diffusion equation in unbounded spaces](paper-0429.md) | [10.58997/ejde.2025.108](https://doi.org/10.58997/ejde.2025.108) | S | 同一个加权初值推翻两条无位置依赖的全局传播界 |
+| 0433 | [Equivalence Relation Between Initial Values and Solutions for Evolution p-Laplacian Equation in Unbounded Space](paper-0433.md) | [10.4208/cmr.2020-0003](https://doi.org/10.4208/cmr.2020-0003) | S | 原加权空间的重标度解全部趋零，推翻非平凡极限族及全局传播界 |
 | 0438 | [The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers](paper-0438.md) | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | S | 允许的参数 A=0、B=−1 使核心尾和除零或发散。负 A 的公式还须按绝对值选择主根。 |
 | 0441 | [A Matrix Method To Solve Linear Recurrences with Constant Coefficients](paper-0441.md) | [10.1080/00150517.1992.12429378](https://doi.org/10.1080/00150517.1992.12429378) | S | 主公式漏掉整个初值段，推论又把递推系数当成初值。已给出覆盖全部下标的通式。 |
 | 0442 | [Infinite Sums Involving Powers of Gibonacci Polynomials](paper-0442.md) | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | S | 定理 1.2 在 x=0 时给出 0=1/8。推论 4.8 的第二个求和下限也错。 |
@@ -259,6 +262,10 @@
 | 0422 | [On Zagreb Eccentricity Indices](paper-0422.md) | [10.5562/cca1801](https://doi.org/10.5562/cca1801) | A | 命题 6 的第三大排序在五阶错误。真实第三名为星，六阶以上的排序可重证。 |
 | 0424 | [The Generalized (Terminal) Wiener Polarity Index of Generalized Bethe Trees and Coalescence of Rooted Trees](paper-0424.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match70/n2/match70n2_603-620.pdf) | A | 定理 4.3 的闭式在二度路径上无定义，定理 5.1 漏掉公共根保留度数的情形。 |
 | 0425 | [Practical stability of linear switched impulsive system with time delay](paper-0425.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2014/262/li.pdf) | A | 引理 3.4 的原条件允许结论取等，须把比较假设覆盖整个滞后窗口。 |
+| 0430 | [Complicated asymptotic behavior of solutions for a porous medium equation with nonlinear sources](paper-0430.md) | [10.1186/1687-2770-2013-35](https://doi.org/10.1186/1687-2770-2013-35) | A | 式 (1.7) 的原缩放可使差值发散，上解的时间变量也须更正 |
+| 0431 | [Complicated asymptotic behavior exponents for solutions of the evolution p-Laplacian equation with absorption](paper-0431.md) | [10.1186/s13661-017-0806-9](https://doi.org/10.1186/s13661-017-0806-9) | A | 齐次初值反驳纯扩散衰减界，另有一个声称有限的时间积分发散 |
+| 0432 | [Remark on the Cauchy problem for the evolution p-Laplacian equation](paper-0432.md) | [10.1186/s13660-017-1449-1](https://doi.org/10.1186/s13660-017-1449-1) | A | 定理 3.3 的时间尺度、局部截断等式以及周期点构造均有反例 |
+| 0435 | [Kamenev-type oscillation criteria for second-order quasilinear differential equations](paper-0435.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2005/27/xu.pdf) | A | 算例 3.2 可有处处为正的解，连同对角线连续性的核条件使判据空置 |
 | 0451 | [On the Wiener polarity index of trees with maximum degree or given number of leaves](paper-0451.md) | [10.1016/j.camwa.2010.07.045](https://doi.org/10.1016/j.camwa.2010.07.045) | A | 推论 2.5 漏掉两种七顶点取等树。 |
 | 0002 | [S-quantale同余的进一步刻画](paper-0002.md) | [10.6054/j.jscnun.2019017](https://doi.org/10.6054/j.jscnun.2019017) | B | 命题 1 的证明把不封闭的集合称为子 S-quantale。已有替代证明。 |
 | 0009 | [Note on the Minimum Bond Incident Degree Indices of k-Cyclic Graphs](paper-0009.md) | [10.46793/match.91-1.255L](https://doi.org/10.46793/match.91-1.255L) | B | 引理 3.2 在 p=1 时不能严格递减，后续应用只需 p>1。 |
@@ -402,6 +409,8 @@
 | 0414 | [Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs](paper-0414.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match84/n3/match84n3_671-690.pdf) | B | 引理 2.7 的中间严格比较漏掉等号边界，四圈加空附路即可复现。 |
 | 0416 | [On Geometric-Arithmetic Indices of (Molecular) Trees, Unicyclic Graphs and Bicyclic Graphs](paper-0416.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match66/n2/match66n2_681-697.pdf) | B | 八顶点双圈图反驳证明中的强制边型，极值排名可用压缩二度链补证 |
 | 0423 | [On the Maximal Eccentric Distance Sums of Graphs](paper-0423.md) | [10.5402/2011/421456](https://doi.org/10.5402/2011/421456) | B | 式 (2.6)–(2.7) 的差值和定理 3.2 的候选归约有误，修正后原前三名成立。 |
+| 0434 | [Critical exponent for the asymptotic behavior of rescaled solutions to the porous medium equation](paper-0434.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2017/10/wang.pdf) | B | 传播与质量下界的证明缺少局部比较和正确的半径换算 |
+| 0436 | [Oscillation criteria for second-order neutral differential equations with distributed deviating arguments](paper-0436.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/10/gui.pdf) | B | 非零系数可和 Stieltjes 测度支撑错开，三条引理中的严格递增失效 |
 | 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | B | 引理 4 的连通刻画遗漏单点图。已补出生成子图嵌入和极值圈数递推。 |
 | 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | B | 式 (23) 的主修正项少一因子，0.87 的统一下界已被 a=4 反驳。 |
 | 0440 | [Varol’s Permutation and Its Generalization](paper-0440.md) | [10.1080/00150517.1996.12429077](https://doi.org/10.1080/00150517.1996.12429077) | B | 引理 8 把 r₄,₂ 算成 0，实际为 8。压缩连续值对可恢复递推。 |

@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 391 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 57 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 400 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 48 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -435,15 +435,15 @@
 | 0425 | [Practical stability of linear switched impulsive system with time delay](paper-0425.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2014/262/li.pdf) | 刊行版 | [原记录第 6876 行](audit-18.txt#L76) |
 | 0426 | [Interval oscillation of second-order Emden-Fowler neutral delay differential equations](paper-0426.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/58/chen.pdf) | 刊行版 | [原记录第 6892 行](audit-18.txt#L92) |
 | 0427 | [Oscillation criteria for impulsive dynamic equations on time scales](paper-0427.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/169/huang.pdf) | 刊行版 | [原记录第 6915 行](audit-18.txt#L115) |
-| 0428 | Complete classification of self-similar solutions for singular polytropic filtration equations | [10.58997/ejde.2025.63](https://doi.org/10.58997/ejde.2025.63) | 两处 DOI 一致 | [原记录第 6938 行](audit-18.txt#L138) |
-| 0429 | Complicated asymptotic behavior of solutions to doubly nonlinear diffusion equation in unbounded spaces | [10.58997/ejde.2025.108](https://doi.org/10.58997/ejde.2025.108) | 两处 DOI 一致 | [原记录第 6959 行](audit-18.txt#L159) |
-| 0430 | Complicated asymptotic behavior of solutions for a porous medium equation with nonlinear sources | [10.1186/1687-2770-2013-35](https://doi.org/10.1186/1687-2770-2013-35) | 两处 DOI 一致 | [原记录第 6981 行](audit-18.txt#L181) |
-| 0431 | Complicated asymptotic behavior exponents for solutions of the evolution p-Laplacian equation with absorption | [10.1186/s13661-017-0806-9](https://doi.org/10.1186/s13661-017-0806-9) | 两处 DOI 一致 | [原记录第 7006 行](audit-18.txt#L206) |
-| 0432 | Remark on the Cauchy problem for the evolution p-Laplacian equation | [10.1186/s13660-017-1449-1](https://doi.org/10.1186/s13660-017-1449-1) | 两处 DOI 一致 | [原记录第 7026 行](audit-18.txt#L226) |
-| 0433 | Equivalence Relation Between Initial Values and Solutions for Evolution p-Laplacian Equation in Unbounded Space | [10.4208/cmr.2020-0003](https://doi.org/10.4208/cmr.2020-0003) | 两处 DOI 一致 | [原记录第 7052 行](audit-18.txt#L252) |
-| 0434 | Critical exponent for the asymptotic behavior of rescaled solutions to the porous medium equation |  | 待核对 | [原记录第 7074 行](audit-18.txt#L274) |
-| 0435 | Kamenev-type oscillation criteria for second-order quasilinear differential equations |  | 待核对 | [原记录第 7099 行](audit-18.txt#L299) |
-| 0436 | Oscillation criteria for second-order neutral differential equations with distributed deviating arguments |  | 待核对 | [原记录第 7122 行](audit-18.txt#L322) |
+| 0428 | [Complete classification of self-similar solutions for singular polytropic filtration equations](paper-0428.md) | [10.58997/ejde.2025.63](https://doi.org/10.58997/ejde.2025.63) | 两处 DOI 一致 | [原记录第 6938 行](audit-18.txt#L138) |
+| 0429 | [Complicated asymptotic behavior of solutions to doubly nonlinear diffusion equation in unbounded spaces](paper-0429.md) | [10.58997/ejde.2025.108](https://doi.org/10.58997/ejde.2025.108) | 两处 DOI 一致 | [原记录第 6959 行](audit-18.txt#L159) |
+| 0430 | [Complicated asymptotic behavior of solutions for a porous medium equation with nonlinear sources](paper-0430.md) | [10.1186/1687-2770-2013-35](https://doi.org/10.1186/1687-2770-2013-35) | 两处 DOI 一致 | [原记录第 6981 行](audit-18.txt#L181) |
+| 0431 | [Complicated asymptotic behavior exponents for solutions of the evolution p-Laplacian equation with absorption](paper-0431.md) | [10.1186/s13661-017-0806-9](https://doi.org/10.1186/s13661-017-0806-9) | 两处 DOI 一致 | [原记录第 7006 行](audit-18.txt#L206) |
+| 0432 | [Remark on the Cauchy problem for the evolution p-Laplacian equation](paper-0432.md) | [10.1186/s13660-017-1449-1](https://doi.org/10.1186/s13660-017-1449-1) | 两处 DOI 一致 | [原记录第 7026 行](audit-18.txt#L226) |
+| 0433 | [Equivalence Relation Between Initial Values and Solutions for Evolution p-Laplacian Equation in Unbounded Space](paper-0433.md) | [10.4208/cmr.2020-0003](https://doi.org/10.4208/cmr.2020-0003) | 两处 DOI 一致 | [原记录第 7052 行](audit-18.txt#L252) |
+| 0434 | [Critical exponent for the asymptotic behavior of rescaled solutions to the porous medium equation](paper-0434.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2017/10/wang.pdf) | 刊行版 | [原记录第 7074 行](audit-18.txt#L274) |
+| 0435 | [Kamenev-type oscillation criteria for second-order quasilinear differential equations](paper-0435.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2005/27/xu.pdf) | 刊行版 | [原记录第 7099 行](audit-18.txt#L299) |
+| 0436 | [Oscillation criteria for second-order neutral differential equations with distributed deviating arguments](paper-0436.md) | [期刊刊行版](https://ejde.math.txstate.edu/Volumes/2007/10/gui.pdf) | 刊行版 | [原记录第 7122 行](audit-18.txt#L322) |
 | 0437 | [On the Minimum Number of Hamilton Cycles in Hamiltonian Threshold Graphs: A Simple Proof](paper-0437.md) | [10.37236/15076](https://doi.org/10.37236/15076) | 两处 DOI 一致 | [原记录第 7144 行](audit-18.txt#L344) |
 | 0438 | [The asymptotic behavior of the reciprocal sum of generalized Fibonacci numbers](paper-0438.md) | [10.3934/era.2025020](https://doi.org/10.3934/era.2025020) | 两处 DOI 一致 | [原记录第 7160 行](audit-18.txt#L360) |
 | 0439 | [On the Sum of Reciprocal Generalized Fibonacci Numbers](paper-0439.md) | [10.1155/2014/402540](https://doi.org/10.1155/2014/402540) | 两处 DOI 一致 | [原记录第 7184 行](audit-18.txt#L384) |
