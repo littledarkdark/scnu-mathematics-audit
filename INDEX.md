@@ -1,6 +1,6 @@
 # 论文及核查证据索引
 
-共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 374 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 74 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
+共 453 个工作记录编号，合并三组已确认的重复论文后暂计 450 篇。其中 383 篇已整理为带分级的条目，1 篇以刊行版明确提出的猜想的反例单列，1 篇因相关反例已有刊行文献而排除于新增勘误分级，其余 65 篇保留工作记录，待逐处复核与定级。[全文核查记录](FULL-TEXT-REVIEWS.md) 另列 12 篇已核完且未发现影响数学结论的错误的论文。点击证据行号可看分卷记录，S/A/B/C 分级见[首页](README.md)。
 
 同一论文的编号对应为 306 → 270、315 → 242、452 → 389。215 与 216 同题但作者和出版年份不同，分别保留。第 156 条的登记库与刊行印刷页记录了不同 DOI 后缀，作者、刊卷和页码一致。
 
@@ -403,10 +403,10 @@
 | 0393 | [On Minimal Energies of Non-Starlike Trees with Given Number of Pendent Vertices](paper-0393.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n3/match62n3_481-490.pdf) | 刊行版 | [原记录第 6268 行](audit-16.txt#L268) |
 | 0394 | [Maximum Detour Index of Unicyclic Graphs with Given Maximum Degree](paper-0394.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20102/volume-102-paper-16.pdf) | 刊行版 | [原记录第 6285 行](audit-16.txt#L285) |
 | 0395 | [一类特殊四面体的性质及其应用](paper-0395.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-3478.pdf) | 刊行版 | [原记录第 6297 行](audit-16.txt#L297) |
-| 0396 | 星像函数类的某些子类 |  | 待核对 | [原记录第 6310 行](audit-16.txt#L310) |
-| 0397 | 某些华罗庚域的Bergman核函数的显式表达 | [10.6054/j.jscnun.2014.02.004](https://doi.org/10.6054/j.jscnun.2014.02.004) | 核查书目 | [原记录第 6323 行](audit-16.txt#L323) |
+| 0396 | [星像函数类的某些子类](paper-0396.md) | [期刊刊行版](https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-878.pdf#page=5) | 刊行版 | [原记录第 6310 行](audit-16.txt#L310) |
+| 0397 | [某些华罗庚域的Bergman核函数的显式表达](paper-0397.md) | [10.6054/j.jscnun.2014.02.004](https://doi.org/10.6054/j.jscnun.2014.02.004) | 核查书目 | [原记录第 6323 行](audit-16.txt#L323) |
 | 0398 | [On Eccentric Connectivity Index](paper-0398.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_181-198.pdf) | 刊行版 | [原记录第 6339 行](audit-16.txt#L339) |
-| 0399 | On Randić Indices of Chemical Trees and Chemical Unicyclic Graphs |  | 待核对 | [原记录第 6353 行](audit-16.txt#L353) |
+| 0399 | [On Randić Indices of Chemical Trees and Chemical Unicyclic Graphs](paper-0399.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match62/n1/match62n1_131-142.pdf) | 刊行版 | [原记录第 6353 行](audit-16.txt#L353) |
 | 0400 | [Edge Szeged Index of Unicyclic Graphs](paper-0400.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_133-144.pdf) | 刊行版 | [原记录第 6367 行](audit-16.txt#L367) |
 | 0401 | [On Average Eccentricity](paper-0401.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match67/n2/match67n2_405-423.pdf) | 刊行版 | [原记录第 6381 行](audit-16.txt#L381) |
 | 0402 | [On Szeged Indices of Unicyclic Graphs](paper-0402.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match63/n1/match63n1_113-132.pdf) | 刊行版 | [原记录第 6395 行](audit-16.txt#L395) |
@@ -417,11 +417,11 @@
 | 0407 | [On Sum-Balaban Index](paper-0407.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20104/volume-104-paper-18.pdf) | 刊行版 | [原记录第 6481 行](audit-17.txt#L81) |
 | 0408 | The Index of Tricyclic Hamiltonian Graphs with Δ(G)=3 |  | 待核对 | [原记录第 6516 行](audit-17.txt#L116) |
 | 0409 | [A Note on the Randić Spectral Radius](paper-0409.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match68/n3/match68n3_913-916.pdf) | 刊行版 | [原记录第 6534 行](audit-17.txt#L134) |
-| 0410 | Distance Spectral Radius of Quasi-Trees |  | 待核对 | [原记录第 6552 行](audit-17.txt#L152) |
+| 0410 | [Distance Spectral Radius of Quasi-Trees](paper-0410.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20134/volume-134-paper-15.pdf) | 刊行版 | [原记录第 6552 行](audit-17.txt#L152) |
 | 0411 | [The Bounds of Spectral Radius of Graphs with a Given Size of Independent Set](paper-0411.md) | [期刊刊行版](https://combinatorialpress.com/article/ars/Volume%20088/volume-88-paper-9.pdf) | 刊行版 | [原记录第 6570 行](audit-17.txt#L170) |
-| 0412 | On Quotient of Geometric–Arithmetic Index and Square of Spectral Radius |  | 待核对 | [原记录第 6596 行](audit-17.txt#L196) |
-| 0413 | The Conjecture About the Comparison for Resolvent Energies of Cycles and Stars |  | 待核对 | [原记录第 6617 行](audit-17.txt#L217) |
-| 0414 | Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs |  | 待核对 | [原记录第 6640 行](audit-17.txt#L240) |
+| 0412 | [On Quotient of Geometric–Arithmetic Index and Square of Spectral Radius](paper-0412.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match85/n1/match85n1_77-86.pdf) | 刊行版 | [原记录第 6596 行](audit-17.txt#L196) |
+| 0413 | [The Conjecture About the Comparison for Resolvent Energies of Cycles and Stars](paper-0413.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match86/n3/match86n3_635-641.pdf) | 刊行版 | [原记录第 6617 行](audit-17.txt#L217) |
+| 0414 | [Extremal Properties of Kirchhoff Index and Degree Resistance Distance of Unicyclic Graphs](paper-0414.md) | [期刊刊行版](https://match.pmf.kg.ac.rs/electronic_versions/Match84/n3/match84n3_671-690.pdf) | 刊行版 | [原记录第 6640 行](audit-17.txt#L240) |
 | 0415 | Some Results on Atom–Bond Connectivity Index of Graphs |  | 待核对 | [原记录第 6684 行](audit-17.txt#L284) |
 | 0416 | On Geometric-Arithmetic Indices of (Molecular) Trees, Unicyclic Graphs and Bicyclic Graphs |  | 待核对 | [原记录第 6704 行](audit-17.txt#L304) |
 | 0417 | The ABC Index of Trees with Given Degree Sequence |  | 待核对 | [原记录第 6726 行](audit-17.txt#L326) |
@@ -452,8 +452,8 @@
 | 0442 | [Infinite Sums Involving Powers of Gibonacci Polynomials](paper-0442.md) | [10.1080/00150517.2024.12427368](https://doi.org/10.1080/00150517.2024.12427368) | 两处 DOI 一致 | [原记录第 7246 行](audit-19.txt#L46) |
 | 0443 | [Injective Systems for Permutation Polynomials over Finite Fields](paper-0443.md) | [10.3934/fcnt.2026016](https://doi.org/10.3934/fcnt.2026016) | 两处 DOI 一致 | [原记录第 7263 行](audit-19.txt#L63) |
 | 0444 | [On an Infinite Family of Unipotent Sylvester–Kac-like Matrices](paper-0444.md) | [10.7546/nntdm.2025.31.4.846-850](https://doi.org/10.7546/nntdm.2025.31.4.846-850) | 两处 DOI 一致 | [原记录第 7281 行](audit-19.txt#L81) |
-| 0445 | (G,F)-points on ℚ-algebraic varieties | [10.7546/nntdm.2025.31.4.747-760](https://doi.org/10.7546/nntdm.2025.31.4.747-760) | 两处 DOI 一致 | [原记录第 7293 行](audit-19.txt#L93) |
-| 0446 | Combined bounds for the standard and generalized singular value decompositions | [10.1553/etna_vol65s500](https://doi.org/10.1553/etna_vol65s500) | 两处 DOI 一致 | [原记录第 7360 行](audit-19.txt#L160) |
+| 0445 | [(G,F)-points on ℚ-algebraic varieties](paper-0445.md) | [10.7546/nntdm.2025.31.4.747-760](https://doi.org/10.7546/nntdm.2025.31.4.747-760) | 两处 DOI 一致 | [原记录第 7293 行](audit-19.txt#L93) |
+| 0446 | [Combined bounds for the standard and generalized singular value decompositions](paper-0446.md) | [10.1553/etna_vol65s500](https://doi.org/10.1553/etna_vol65s500) | 两处 DOI 一致 | [原记录第 7360 行](audit-19.txt#L160) |
 | 0447 | On sequences without short zero-sum subsequences | [10.37236/11963](https://doi.org/10.37236/11963) | 两处 DOI 一致 | [原记录第 7394 行](audit-19.txt#L194) |
 | 0448 | A Generalization of Graham’s Conjecture | [10.37236/5189](https://doi.org/10.37236/5189) | 两处 DOI 一致 | [原记录第 7427 行](audit-19.txt#L227) |
 | 0449 | Flag-transitive point-primitive symmetric (v,k,λ) designs with bounded k | [10.37236/9335](https://doi.org/10.37236/9335) | 核查书目 | [原记录第 7462 行](audit-19.txt#L262) |
