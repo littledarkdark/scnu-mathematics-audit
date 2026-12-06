@@ -247,7 +247,7 @@ Ars Combinatoria 114 (2014)，129–143。第一、第三作者署华南师范�
 期刊正式版 https://combinatorialpress.com/article/ars/Volume%20114/volume-114-paper-12.pdf
 
 一百九十二、Muhuo Liu、Xuezhong Tan、Bolian Liu，The (Signless) Laplacian Spectral Radius of Unicyclic and Bicyclic Graphs with n Vertices and k Pendant Vertices
-Czechoslovak Mathematical Journal 60 (2010)，849–867，DOI 10.1007/s10587-010-0053-z。通信作者 Bolian Liu 署华南师范大学数学学院。核对了第 852 页引理 2.4 及第 860 页引理 4.2 对 W₂ 的估计。
+Czechoslovak Mathematical Journal 60 (2010)，849–867，DOI 10.1007/s10587-010-0053-z。通信作者 Bolian Liu 署华南师范大学数学学院。核对了第 852 页引理 2.4 及第 861 页引理 4.2 对 W₂ 的估计。
 
 引理 2.4 的严格不等式缺少条件。令 M=diag(2,1)、y=(1,1)ᵀ、μ′=2，则 My=(2,1)ᵀ≤μ′y，且两向量不同，然而 ρ(M)=2。一般地，将实对称非负矩阵按非零支撑的连通分量分块。每块 Mᵢ 的正 Perron 向量 zᵢ 满足 (μ′−ρ(Mᵢ))zᵢᵀyᵢ=zᵢᵀ(μ′yᵢ−Mᵢyᵢ)。因此 ρ(M)≤μ′，且严格小于当且仅当每块至少有一个坐标严格不等。特别地，加上 M 不可约即可恢复原严格结论。定理 2.2(2) 调用此引理时，Q(G′) 来自连通细分图，确为不可约，所以其证明可应用修正版。
 

@@ -32,7 +32,7 @@ T₆：主路径 7 点，(2,1),(2,1),(3,1),(3,1),(3,2),(6,1),(6,1)。
 
 
 三百七十七、On a Pair of Equienergetic Graphs
-Jianping Liu、Bolian Liu。MATCH Communications in Mathematical and in Computer Chemistry 59(2), 275–278（2008）。刊行版首页列两位作者均署华南师范大学数学科学学院。以下问题由复算该刊行版陈述发现。
+Jianping Liu、Bolian Liu。MATCH Communications in Mathematical and in Computer Chemistry 59(2), 275–278（2008）。刊行版首页列两位作者均署华南师范大学数学科学学院。既有文献核对：五阶反例见 Ramane 等（2004）第 6 页 https://imi.pmf.kg.ac.rs/kjm/pub/1261673102351_1.pdf#page=2 。Stanković 等（2009）第 444 页明确指向本文并给出七阶反例 https://match.pmf.kg.ac.rs/electronic_versions/Match61/n2/match61n2_443-450.pdf#page=2 。本条保留复算过程，排除于新增勘误分级。
 
 第 275 页断言五顶点及以下没有连通等能图，第 277 页结尾把连通非同谱等能图对的存在阶数写成 p=6 且 p≥8。五顶点、七顶点各有精确反例；即使把原式中的“且”改为“或”也不能恢复结论。按全文的连通图语境，正确分类是恰在 p≥5 时存在。
 
